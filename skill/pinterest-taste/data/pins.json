@@ -2142,7 +2142,8 @@
     "micro-interactions",
     "education",
     "ai-chat",
-    "travel-booking"
+    "travel-booking",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "1008595279057793902",
@@ -2152,7 +2153,8 @@
     "loading animation ui 2026",
     "e-learning dashboard ui 2026",
     "ai chat app ui 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "a purple screen with the word zelios on it",
    "url": "https://www.pinterest.com/pin/1008595279057793902/"
@@ -3925,7 +3927,8 @@
     "social",
     "data-viz",
     "ai-chat",
-    "travel-booking"
+    "travel-booking",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "1015069203521481095",
@@ -3937,7 +3940,8 @@
     "micro interactions ui 2026",
     "colorful data visualization ui 2026",
     "colorful ai chat app ui 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the community circle with people on each side and one person in the middle, surrounded by bubbles",
    "url": "https://www.pinterest.com/pin/1015069203521481095/"
@@ -5147,7 +5151,8 @@
     "saas-web-app",
     "social",
     "landing-page",
-    "ecommerce"
+    "ecommerce",
+    "onboarding-auth"
    ],
    "collected": "2026-11-18",
    "id": "1018658009476068010",
@@ -5159,7 +5164,8 @@
     "colorful landing page design 2026",
     "typography web design 2026",
     "colorful ecommerce app ui 2026",
-    "editorial web design 2026"
+    "editorial web design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Podcasts Platform UI",
    "url": "https://www.pinterest.com/pin/1018658009476068010/"
@@ -38853,12 +38859,14 @@
   },
   "1087619378815514928": {
    "categories": [
-    "fintech"
+    "fintech",
+    "onboarding-auth"
    ],
    "collected": "2026-11-30",
    "id": "1087619378815514928",
    "queries": [
-    "banking app ui design 2026"
+    "banking app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the landing page for an app that is designed to look like it has been made into a",
    "url": "https://www.pinterest.com/pin/1087619378815514928/"
@@ -39189,7 +39197,8 @@
     "portfolio",
     "navigation",
     "education",
-    "dark-mode"
+    "dark-mode",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "1088111959986134023",
@@ -39198,7 +39207,8 @@
     "personal website design 2026",
     "website navigation menu design 2026",
     "e-learning dashboard ui 2026",
-    "colorful dark mode ui 2026"
+    "colorful dark mode ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an orange and black web page with the words'experience at the edge '",
    "url": "https://www.pinterest.com/pin/1088111959986134023/"
@@ -47807,7 +47817,8 @@
     "typography",
     "saas-web-app",
     "ecommerce",
-    "landing-page"
+    "landing-page",
+    "onboarding-auth"
    ],
    "collected": "2026-11-17",
    "id": "1092685928386431651",
@@ -47818,7 +47829,8 @@
     "b2b saas ui design 2026",
     "product page ui design 2026",
     "website hero section design 2026",
-    "portfolio website design 2026"
+    "portfolio website design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the landing page for an app that is designed to look like a mobile phone and it has",
    "url": "https://www.pinterest.com/pin/1092685928386431651/"
@@ -52511,12 +52523,14 @@
   },
   "1094726622070214486": {
    "categories": [
-    "empty-states"
+    "empty-states",
+    "onboarding-auth"
    ],
    "collected": "2026-12-03",
    "id": "1094726622070214486",
    "queries": [
-    "colorful empty state ui design 2026"
+    "colorful empty state ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "This contains an image of: Put a More Human Touch on Healthcare with Free App UI Kits",
    "url": "https://www.pinterest.com/pin/1094726622070214486/"
@@ -53506,6 +53520,18 @@
    "title": "the eddaca course list is displayed on an iphone's ipad screen,",
    "url": "https://www.pinterest.com/pin/1094796990706749426/"
   },
+  "1094796990706782553": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1094796990706782553",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an image of a web page with the wordpress button highlighted",
+   "url": "https://www.pinterest.com/pin/1094796990706782553/"
+  },
   "1094796990706827710": {
    "categories": [
     "education"
@@ -54418,6 +54444,18 @@
    ],
    "title": "A dark landing page with a bento grid of rounded tiles holding a chart, a large number and a product screenshot under a short headline.",
    "url": "https://www.pinterest.com/pin/1095993259443031345/"
+  },
+  "1095993259443231916": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1095993259443231916",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "An iPhone playing an animated onboarding page in light mode: spoken words turning into a list of tasks, with the headline “Get it all out of your head.”",
+   "url": "https://www.pinterest.com/pin/1095993259443231916/"
   },
   "1095993259443860642": {
    "categories": [
@@ -63663,7 +63701,8 @@
     "wearables",
     "components",
     "mobile-app",
-    "typography"
+    "typography",
+    "onboarding-auth"
    ],
    "collected": "2026-11-29",
    "id": "1098878377865009983",
@@ -63671,7 +63710,8 @@
     "smartwatch ui design 2026",
     "ui card design 2026",
     "mobile app ui design 2026",
-    "typography web design 2026"
+    "typography web design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the homepage button is lit up with colorful lights",
    "url": "https://www.pinterest.com/pin/1098878377865009983/"
@@ -76476,7 +76516,8 @@
     "typography",
     "bento-grid",
     "education",
-    "productivity"
+    "productivity",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "1107181889666217535",
@@ -76489,7 +76530,8 @@
     "bento grid ui design 2026",
     "sidebar navigation ui 2026",
     "e-learning dashboard ui 2026",
-    "notes app ui 2026"
+    "notes app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the brand identity is displayed on an apple product packaging design and development guide, designed for brands like this one",
    "url": "https://www.pinterest.com/pin/1107181889666217535/"
@@ -77239,7 +77281,8 @@
     "colorful pricing page ui design 2026",
     "checkout ui design 2026",
     "pricing page ui design 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an apple product is displayed on the back of a white and orange box with text below it",
    "url": "https://www.pinterest.com/pin/1107181889670839851/"
@@ -77653,7 +77696,8 @@
     "bento-grid",
     "productivity",
     "components",
-    "travel-booking"
+    "travel-booking",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "1107181889673145434",
@@ -77668,7 +77712,8 @@
     "bento grid ui design 2026",
     "notes app ui 2026",
     "button ui design 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an image of a website page for a dog sitter",
    "url": "https://www.pinterest.com/pin/1107181889673145434/"
@@ -80962,12 +81007,14 @@
   },
   "1108378158349607822": {
    "categories": [
-    "empty-states"
+    "empty-states",
+    "onboarding-auth"
    ],
    "collected": "2026-11-19",
    "id": "1108378158349607822",
    "queries": [
-    "colorful empty state ui design 2026"
+    "colorful empty state ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an email form with the text get appointment reminders, and then click on notifications",
    "url": "https://www.pinterest.com/pin/1108378158349607822/"
@@ -81492,6 +81539,18 @@
    ],
    "title": "someone is holding their cell phone with the message lumina on it's screen",
    "url": "https://www.pinterest.com/pin/1108378158351221120/"
+  },
+  "1108378158351267357": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1108378158351267357",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an iphone screen showing the instructions for how to make a text message with blue and white buttons",
+   "url": "https://www.pinterest.com/pin/1108378158351267357/"
   },
   "1108378158351380900": {
    "categories": [
@@ -84108,7 +84167,8 @@
    "id": "1110348483168358874",
    "queries": [
     "colorful mobile app ui design 2026",
-    "colorful onboarding screens ui 2026"
+    "colorful onboarding screens ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "This contains an image of: Make Every First Click Count with Beautiful Free Login Screen UI Kits",
    "url": "https://www.pinterest.com/pin/1110348483168358874/"
@@ -84704,6 +84764,18 @@
    ],
    "title": "an iphone case with a black arrow on the front and pink back, against a white background",
    "url": "https://www.pinterest.com/pin/1110770695649083190/"
+  },
+  "1110770695649130509": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1110770695649130509",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "",
+   "url": "https://www.pinterest.com/pin/1110770695649130509/"
   },
   "1110770695649281689": {
    "categories": [
@@ -88383,13 +88455,15 @@
   "1112529914236130448": {
    "categories": [
     "fintech",
-    "pricing"
+    "pricing",
+    "onboarding-auth"
    ],
    "collected": "2026-11-30",
    "id": "1112529914236130448",
    "queries": [
     "banking app ui design 2026",
-    "pricing page ui design 2026"
+    "pricing page ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the landing page for an appliance that is designed to look like a credit card",
    "url": "https://www.pinterest.com/pin/1112529914236130448/"
@@ -93427,6 +93501,18 @@
    "title": "an orange and white website design with multiple buttons",
    "url": "https://www.pinterest.com/pin/1114781714047191965/"
   },
+  "1114781714047215442": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1114781714047215442",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an iphone screen with the text, choose how you're feeling right now neutral",
+   "url": "https://www.pinterest.com/pin/1114781714047215442/"
+  },
   "1114781714047243188": {
    "categories": [
     "productivity"
@@ -96369,6 +96455,18 @@
    ],
    "title": "This contains an image of: Weight Tracker App",
    "url": "https://www.pinterest.com/pin/1114852082793754741/"
+  },
+  "1114852082794363639": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1114852082794363639",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an iphone screen with the text complete guide and start tracking on it's display",
+   "url": "https://www.pinterest.com/pin/1114852082794363639/"
   },
   "1114852082794436559": {
    "categories": [
@@ -100983,7 +101081,8 @@
     "dark-mode",
     "wearables",
     "data-viz",
-    "typography"
+    "typography",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "1119003838692091027",
@@ -101009,7 +101108,8 @@
     "web app interface design 2026",
     "mobile app ui design 2026",
     "data visualization ui 2026",
-    "typography web design 2026"
+    "typography web design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an image of the back side of a cell phone that is lit up in blue and purple",
    "url": "https://www.pinterest.com/pin/1119003838692091027/"
@@ -101770,7 +101870,8 @@
     "editorial web design 2026",
     "sidebar navigation ui 2026",
     "portfolio website design 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an image of a website page with the title need a cool website? i've got you covered",
    "url": "https://www.pinterest.com/pin/1120622319783739580/"
@@ -108499,7 +108600,8 @@
     "forms-settings",
     "ecommerce",
     "data-viz",
-    "portfolio"
+    "portfolio",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "1125337025667428184",
@@ -108532,7 +108634,8 @@
     "analytics dashboard ui 2026",
     "personal website design 2026",
     "task management app ui 2026",
-    "calendar app ui design 2026"
+    "calendar app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Modern finance dashboard UI design featuring invoice management, payment tracking, analytics charts, customer data, revenue monitoring, and a premium SaaS interface with clean purple-themed visual design.",
    "url": "https://www.pinterest.com/pin/1125337025667428184/"
@@ -108565,12 +108668,14 @@
   },
   "1125337025668733657": {
    "categories": [
-    "mobile-app"
+    "mobile-app",
+    "onboarding-auth"
    ],
    "collected": "2026-11-27",
    "id": "1125337025668733657",
    "queries": [
-    "android app ui design 2026"
+    "android app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "three smartphones displaying the dolchly pdf app ui kit for windows and mac",
    "url": "https://www.pinterest.com/pin/1125337025668733657/"
@@ -113315,7 +113420,8 @@
     "colorful travel app ui design 2026",
     "colorful 3d illustration ui app 2026",
     "booking app ui 2026",
-    "colorful mobile app ui design 2026"
+    "colorful mobile app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "three cell phones with different emoticions on them and one has an ad for dygo",
    "url": "https://www.pinterest.com/pin/1127307350523240815/"
@@ -114928,7 +115034,8 @@
    "categories": [
     "micro-interactions",
     "media-music",
-    "illustration-3d"
+    "illustration-3d",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "1128573987891225555",
@@ -114937,7 +115044,8 @@
     "podcast app ui 2026",
     "ui animation 2026",
     "streaming app ui 2026",
-    "3d illustration ui app 2026"
+    "3d illustration ui app 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the red screen has an arrow pointing up to it's left side and there is text that reads, their audience",
    "url": "https://www.pinterest.com/pin/1128573987891225555/"
@@ -119965,7 +120073,8 @@
     "color-palettes",
     "navigation",
     "education",
-    "components"
+    "components",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "1130192469035050499",
@@ -119993,7 +120102,8 @@
     "website navigation menu design 2026",
     "portfolio website design 2026",
     "e-learning dashboard ui 2026",
-    "button ui design 2026"
+    "button ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an image of a website page with the words meet your at teammate for supply chain leaders",
    "url": "https://www.pinterest.com/pin/1130192469035050499/"
@@ -128205,7 +128315,8 @@
     "colorful empty state ui design 2026",
     "e-learning dashboard ui 2026",
     "login signup ui design 2026",
-    "button ui design 2026"
+    "button ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the text are you a on a blurry green background",
    "url": "https://www.pinterest.com/pin/1132373900083525385/"
@@ -137746,7 +137857,8 @@
     "components",
     "ecommerce",
     "portfolio",
-    "crypto-web3"
+    "crypto-web3",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "1140114461956597535",
@@ -137762,7 +137874,8 @@
     "ecommerce app ui 2026",
     "colorful dashboard ui design 2026",
     "personal website design 2026",
-    "web3 dashboard ui 2026"
+    "web3 dashboard ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Pacbuck fintech dashboard UI showing a multi-currency digital wallet with USD, GBP and EUR balances, send and receive money, FX exchange, local withdrawals, payment card, exchange rates, recipients and recent transaction",
    "url": "https://www.pinterest.com/pin/1140114461956597535/"
@@ -147779,7 +147892,8 @@
     "colorful ai chat app ui 2026",
     "shopping app ui 2026",
     "colorful 3d illustration ui app 2026",
-    "ai chat app ui 2026"
+    "ai chat app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "a computer screen with the word cross - border finance on it and a world map in the background",
    "url": "https://www.pinterest.com/pin/1145532855388728551/"
@@ -150712,6 +150826,18 @@
    ],
    "title": "the user login screen is shown",
    "url": "https://www.pinterest.com/pin/1146869861387227568/"
+  },
+  "1146869861387254131": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "1146869861387254131",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "the app is showing what it looks like to be on an iphone or ipad,",
+   "url": "https://www.pinterest.com/pin/1146869861387254131/"
   },
   "1146869861387336297": {
    "categories": [
@@ -160725,7 +160851,8 @@
     "real-estate",
     "education",
     "landing-page",
-    "typography"
+    "typography",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "118852877664739880",
@@ -160736,7 +160863,8 @@
     "property website design 2026",
     "e-learning dashboard ui 2026",
     "colorful landing page design 2026",
-    "colorful typography web design 2026"
+    "colorful typography web design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "This contains an image of: Thème WordPress pour la finance et l'investissement dans le patrimoine financier",
    "url": "https://www.pinterest.com/pin/118852877664739880/"
@@ -176256,7 +176384,8 @@
    "collected": "2026-12-02",
    "id": "253538654021339089",
    "queries": [
-    "colorful onboarding screens ui 2026"
+    "colorful onboarding screens ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "someone is holding up their smart phone to show the app for daily updates on it",
    "url": "https://www.pinterest.com/pin/253538654021339089/"
@@ -180357,6 +180486,18 @@
    ],
    "title": "the user interface is designed to look like they have different buttons and numbers on them",
    "url": "https://www.pinterest.com/pin/270075308903712566/"
+  },
+  "270075308903787212": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "270075308903787212",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an iphone screen with the message welcome to general, you're first journey here",
+   "url": "https://www.pinterest.com/pin/270075308903787212/"
   },
   "270216046388663233": {
    "categories": [
@@ -185575,6 +185716,18 @@
    ],
    "title": "the dashboards are displaying different financial information and data, including numbers, bars, and graphs",
    "url": "https://www.pinterest.com/pin/285204588900150314/"
+  },
+  "285204588900153827": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "285204588900153827",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an iphone with the text meet your atteaammates on it's screen",
+   "url": "https://www.pinterest.com/pin/285204588900153827/"
   },
   "285204588900156628": {
    "categories": [
@@ -192335,7 +192488,8 @@
     "colorful neubrutalism ui design 2026",
     "mobile app ui design 2026",
     "typography web design 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the screens are showing different messages and chats for people to use on their phones",
    "url": "https://www.pinterest.com/pin/333055334965068324/"
@@ -193343,13 +193497,15 @@
   "335799715990263483": {
    "categories": [
     "productivity",
-    "travel-booking"
+    "travel-booking",
+    "onboarding-auth"
    ],
    "collected": "2026-12-03",
    "id": "335799715990263483",
    "queries": [
     "notes app ui 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the game uxu roadmap is now available",
    "url": "https://www.pinterest.com/pin/335799715990263483/"
@@ -196130,7 +196286,8 @@
     "social",
     "saas-web-app",
     "productivity",
-    "dashboard"
+    "dashboard",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "350577152264403736",
@@ -196142,7 +196299,8 @@
     "task management app ui 2026",
     "dashboard ui design 2026",
     "calendar app ui design 2026",
-    "admin dashboard ui 2026"
+    "admin dashboard ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "a screenshot of a calendar with the date and time listed on it, as well as other items",
    "url": "https://www.pinterest.com/pin/350577152264403736/"
@@ -204034,7 +204192,8 @@
     "color-palettes",
     "empty-states",
     "typography",
-    "forms-settings"
+    "forms-settings",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "380413499797900075",
@@ -204061,7 +204220,8 @@
     "error page ui design 2026",
     "font pairing ui 2026",
     "form ui design 2026",
-    "typography web design 2026"
+    "typography web design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "the text reads provide complex widgets to improve",
    "url": "https://www.pinterest.com/pin/380413499797900075/"
@@ -206882,7 +207042,8 @@
     "social",
     "food-delivery",
     "ecommerce",
-    "mobile-app"
+    "mobile-app",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "395261304820160407",
@@ -206896,7 +207057,8 @@
     "colorful neubrutalism ui design 2026",
     "colorful food delivery app ui 2026",
     "ecommerce app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "two cell phones with different screens on them, one showing burgers and the other displaying an app",
    "url": "https://www.pinterest.com/pin/395261304820160407/"
@@ -215578,6 +215740,18 @@
    ],
    "title": "an image of a website page with the words go - to platform for effortlessly creating custom business apps",
    "url": "https://www.pinterest.com/pin/449445237831536517/"
+  },
+  "449445237831536558": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "449445237831536558",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an image of a web page with the words customizable feeds for all development and no - code tools",
+   "url": "https://www.pinterest.com/pin/449445237831536558/"
   },
   "449445237831556091": {
    "categories": [
@@ -240617,12 +240791,14 @@
   },
   "522487994290612665": {
    "categories": [
-    "glassmorphism"
+    "glassmorphism",
+    "onboarding-auth"
    ],
    "collected": "2026-11-23",
    "id": "522487994290612665",
    "queries": [
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an iphone screen with the research page on it",
    "url": "https://www.pinterest.com/pin/522487994290612665/"
@@ -243280,7 +243456,8 @@
     "ai chat app ui",
     "ai assistant ui design 2026",
     "podcast app ui 2026",
-    "colorful onboarding screens ui 2026"
+    "colorful onboarding screens ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an orange and black phone with the text what on it",
    "url": "https://www.pinterest.com/pin/533676624618585369/"
@@ -248298,7 +248475,8 @@
     "crypto-web3",
     "forms-settings",
     "components",
-    "mobile-app"
+    "mobile-app",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "564005553357255595",
@@ -248313,7 +248491,8 @@
     "checkout ui design 2026",
     "ui card design 2026",
     "ios app ui 2026",
-    "finance dashboard ui 2026"
+    "finance dashboard ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Light ☀️ or Dark ⚡? 📝 Designed by: @memento___studios . 👉 Follow @uiuxbunker for more UI inspiration⁠ and Daily Tips⁠⠀⠀⠀⠀⠀⠀ Use #uiuxbunker and tag us to be featured 😉 ⠀⠀ ⁠.⠀⠀⠀⠀⠀ .⠀⠀⠀⠀⠀ #ui #ux #appdesign #interfacedesig",
    "url": "https://www.pinterest.com/pin/564005553357255595/"
@@ -258489,6 +258668,18 @@
    "title": "Credit: @bhavna.uix Stop Using Inter for Everything Here's 7 Clean Alternatives to Inter for Your Next UI Project. 1. Geist – Precision for tech-heavy SaaS. 2. Satoshi – Modernist, sharp, and intentional. 3. Plus Jakarta",
    "url": "https://www.pinterest.com/pin/606086062397880333/"
   },
+  "606086062398023190": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "606086062398023190",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "Baby Tracker & Parenting App UI Design 💜👶 📝 Designed by: @sahil.design_ 👉 Follow @uiuxbunker for more UI inspiration⁠ and Daily Tips⁠⠀⠀⠀⠀⠀⠀ Use #uiuxbunker and tag us to be featured 😉 ⠀ ⠀ #ui #ux #appdesign #interfacedes",
+   "url": "https://www.pinterest.com/pin/606086062398023190/"
+  },
   "606086062398084885": {
    "categories": [
     "glassmorphism",
@@ -258611,7 +258802,8 @@
     "ios app ui 2026",
     "ai chat app ui 2026",
     "button ui design 2026",
-    "colorful ai chat app ui 2026"
+    "colorful ai chat app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Credit: @setyosn x @suasanadsgn Isometric Plugin 👉 Follow @uiuxbunker for more UI inspiration⁠ and Daily Tips Use #uiuxbunker and tag us to be featured 😉 #figmaplugins #figmadesign #figmatutorial #figma #figmatips #figma",
    "url": "https://www.pinterest.com/pin/606086062398468862/"
@@ -259018,7 +259210,8 @@
     "e-learning dashboard ui 2026",
     "ios app ui 2026",
     "colorful ui components design system 2026",
-    "notes app ui 2026"
+    "notes app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "a big screen with some stickers on it's side and an ad for wordly",
    "url": "https://www.pinterest.com/pin/606086062398971836/"
@@ -304963,13 +305156,15 @@
   },
   "784259722655792982": {
    "categories": [
-    "travel-booking"
+    "travel-booking",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "784259722655792982",
    "queries": [
     "hotel booking ui 2026",
-    "travel app ui design 2026"
+    "travel app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an iphone map showing the location of two small islands in the water and on top of each other",
    "url": "https://www.pinterest.com/pin/784259722655792982/"
@@ -307909,7 +308104,8 @@
     "button ui design 2026",
     "colorful ai chat app ui 2026",
     "colorful dark mode ui 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an info sheet with the names and numbers of different vehicles on it's side",
    "url": "https://www.pinterest.com/pin/797277940318790723/"
@@ -310236,14 +310432,16 @@
   "809873945528967301": {
    "categories": [
     "health-fitness",
-    "travel-booking"
+    "travel-booking",
+    "onboarding-auth"
    ],
    "collected": "2026-11-19",
    "id": "809873945528967301",
    "queries": [
     "fitness app ui design 2026",
     "booking app ui 2026",
-    "health app ui 2026"
+    "health app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an image of the app for sleep better, with different screens and text on it",
    "url": "https://www.pinterest.com/pin/809873945528967301/"
@@ -335297,7 +335495,8 @@
     "micro-interactions",
     "color-palettes",
     "saas-web-app",
-    "components"
+    "components",
+    "onboarding-auth"
    ],
    "collected": "2026-11-14",
    "id": "890657263828171584",
@@ -335307,7 +335506,8 @@
     "ui animation 2026",
     "gradient ui design 2026",
     "saas web app ui 2026",
-    "button ui design 2026"
+    "button ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "a purple and black background with the words what's on your mind today?",
    "url": "https://www.pinterest.com/pin/890657263828171584/"
@@ -337928,6 +338128,18 @@
    ],
    "title": "an image of a website page with the text'brautiism'on it",
    "url": "https://www.pinterest.com/pin/893331276096078362/"
+  },
+  "893331276096219324": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "893331276096219324",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "the wordpress website is displayed with many different images and text, including an image of people",
+   "url": "https://www.pinterest.com/pin/893331276096219324/"
   },
   "893331276096219337": {
    "categories": [
@@ -343694,12 +343906,14 @@
   },
   "904590275160126783": {
    "categories": [
-    "education"
+    "education",
+    "onboarding-auth"
    ],
    "collected": "2026-11-29",
    "id": "904590275160126783",
    "queries": [
-    "e-learning dashboard ui 2026"
+    "e-learning dashboard ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "someone is holding up their phone to show the user's identment screen",
    "url": "https://www.pinterest.com/pin/904590275160126783/"
@@ -349506,7 +349720,8 @@
     "ai chat app ui 2026",
     "colorful dark mode ui 2026",
     "hotel booking ui 2026",
-    "colorful typography web design 2026"
+    "colorful typography web design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Cool Animations and Beautiful Interactions Featuring lots of cool animations and beautiful interactions, RedSun makes your website engaging and dynamic. The high-detail design ensures a great user experience. Easy Custom",
    "url": "https://www.pinterest.com/pin/926052742129752155/"
@@ -350870,7 +351085,8 @@
     "landing-page",
     "ecommerce",
     "pricing",
-    "saas-web-app"
+    "saas-web-app",
+    "onboarding-auth"
    ],
    "collected": "2026-11-15",
    "id": "930204498051449762",
@@ -350879,7 +351095,8 @@
     "product page ui design 2026",
     "landing page design 2026",
     "pricing page ui design 2026",
-    "b2b saas ui design 2026"
+    "b2b saas ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Payno personal finance SaaS landing page with cloud-white aesthetic, mobile app hero, four-feature grid, market analytics section, earnings screen with balance figures, three-tier pricing layout, and social proof testimo",
    "url": "https://www.pinterest.com/pin/930204498051449762/"
@@ -359052,6 +359269,18 @@
    ],
    "title": "the landing page for streamline's new website",
    "url": "https://www.pinterest.com/pin/951948440007601802/"
+  },
+  "951948440007601819": {
+   "categories": [
+    "onboarding-auth"
+   ],
+   "collected": "2026-12-03",
+   "id": "951948440007601819",
+   "queries": [
+    "onboarding screens ui 2026"
+   ],
+   "title": "an image of the secure practice management page on a computer screen with blue sky in the background",
+   "url": "https://www.pinterest.com/pin/951948440007601819/"
   },
   "951948440011007537": {
    "categories": [
@@ -367515,7 +367744,8 @@
     "gradient ui design 2026",
     "colorful social media app ui design 2026",
     "colorful education app ui design 2026",
-    "colorful dark mode ui 2026"
+    "colorful dark mode ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "Poster listing eight UI/UX design trends for mobile apps in 2026, including liquid glass, glassmorphism and bento layouts.",
    "url": "https://www.pinterest.com/pin/979884831447328447/"
