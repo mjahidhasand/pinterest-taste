@@ -7748,7 +7748,8 @@
    "queries": [
     "form ui design 2026",
     "login signup ui design 2026",
-    "checkout ui design 2026"
+    "checkout ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/1023372715322155878/"
@@ -13047,6 +13048,18 @@
    "title": "the screens are all different colors and sizes, but there is no image on them",
    "url": "https://www.pinterest.com/pin/1034209501941763428/"
   },
+  "1034209501941806935": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1034209501941806935",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "This contains an image of: UI Highlight: AI Widget",
+   "url": "https://www.pinterest.com/pin/1034209501941806935/"
+  },
   "1034209501941923267": {
    "categories": [
     "ai-chat"
@@ -15588,6 +15601,18 @@
    ],
    "title": "the app is designed to help people learn how to use technology",
    "url": "https://www.pinterest.com/pin/1040261213900432846/"
+  },
+  "1040261213901641781": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1040261213901641781",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an iphone screen with the message break on it and another screenshote in the background",
+   "url": "https://www.pinterest.com/pin/1040261213901641781/"
   },
   "1040261213919380338": {
    "categories": [
@@ -35816,7 +35841,8 @@
    "id": "1083326885408521809",
    "queries": [
     "colorful settings page ui design 2026",
-    "sidebar navigation ui 2026"
+    "sidebar navigation ui 2026",
+    "settings page ui design 2026"
    ],
    "title": "two screens showing different types of user profiles on the same screen, one with an email address",
    "url": "https://www.pinterest.com/pin/1083326885408521809/"
@@ -36009,12 +36035,14 @@
   },
   "1083326885409075134": {
    "categories": [
-    "components"
+    "components",
+    "forms-settings"
    ],
    "collected": "2026-11-19",
    "id": "1083326885409075134",
    "queries": [
-    "ui card design 2026"
+    "ui card design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a computer screen with the name caran lefevre on it",
    "url": "https://www.pinterest.com/pin/1083326885409075134/"
@@ -39319,7 +39347,8 @@
    "queries": [
     "ui card design 2026",
     "web app interface design 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the dashboard screen for an app that is designed to look like it's running",
    "url": "https://www.pinterest.com/pin/1084241679076249834/"
@@ -40216,13 +40245,15 @@
   },
   "1084382416567393662": {
    "categories": [
-    "mobile-app"
+    "mobile-app",
+    "forms-settings"
    ],
    "collected": "2026-12-08",
    "id": "1084382416567393662",
    "queries": [
     "ios app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "two screens showing the same user's profile on their mobile devices, one with different emoticions",
    "url": "https://www.pinterest.com/pin/1084382416567393662/"
@@ -45095,6 +45126,18 @@
    ],
    "title": "two screens showing the different messages on their mobile devices, one with people's avatars",
    "url": "https://www.pinterest.com/pin/1087619378815957773/"
+  },
+  "1087619378816026346": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1087619378816026346",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "two iphone screens showing the before and after of their user's profile, with an arrow pointing to them",
+   "url": "https://www.pinterest.com/pin/1087619378816026346/"
   },
   "1087619378817264285": {
    "categories": [
@@ -50747,7 +50790,8 @@
    "collected": "2026-12-07",
    "id": "1091489659729246740",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "Blue glass settings screen with a gear tile, account rows, Light and Dark options, and a Sign out link.",
    "url": "https://www.pinterest.com/pin/1091489659729246740/"
@@ -68428,6 +68472,18 @@
    "title": "the pricing page for an app",
    "url": "https://www.pinterest.com/pin/1096696946797136067/"
   },
+  "1096696946797357041": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1096696946797357041",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the web design uix interface is clean and simple, but it's easy to use",
+   "url": "https://www.pinterest.com/pin/1096696946797357041/"
+  },
   "1096767315511068150": {
    "categories": [
     "typography"
@@ -74180,7 +74236,8 @@
    "id": "1098878377866106138",
    "queries": [
     "colorful saas web app ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "several screens showing different types of web pages",
    "url": "https://www.pinterest.com/pin/1098878377866106138/"
@@ -103680,12 +103737,14 @@
   },
   "1112529914236789929": {
    "categories": [
-    "wearables"
+    "wearables",
+    "forms-settings"
    ],
    "collected": "2026-12-08",
    "id": "1112529914236789929",
    "queries": [
-    "smart home app ui 2026"
+    "smart home app ui 2026",
+    "settings page ui design 2026"
    ],
    "title": "an iphone screen showing the control panel",
    "url": "https://www.pinterest.com/pin/1112529914236789929/"
@@ -116620,6 +116679,18 @@
    ],
    "title": "This contains an image of: A/B Testing in UX: Guide for Better Design Decisions",
    "url": "https://www.pinterest.com/pin/1116470563919276899/"
+  },
+  "1116470563919372186": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1116470563919372186",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an image of some food on display in a black and white frame with different images",
+   "url": "https://www.pinterest.com/pin/1116470563919372186/"
   },
   "1116470563919372187": {
    "categories": [
@@ -129880,12 +129951,14 @@
   },
   "1126533294324980253": {
    "categories": [
-    "pricing"
+    "pricing",
+    "forms-settings"
    ],
    "collected": "2026-12-08",
    "id": "1126533294324980253",
    "queries": [
-    "pricing page ui design 2026"
+    "pricing page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "a computer screen showing pricing plans on it",
    "url": "https://www.pinterest.com/pin/1126533294324980253/"
@@ -132734,7 +132807,8 @@
    "queries": [
     "form ui design 2026",
     "product page ui design 2026",
-    "task management app ui 2026"
+    "task management app ui 2026",
+    "settings page ui design 2026"
    ],
    "title": "a screenshot of a web page with the wordpress creation section highlighted on it",
    "url": "https://www.pinterest.com/pin/1127307350526618579/"
@@ -134998,6 +135072,18 @@
    "title": "a cell phone with the text best al chat app for students on it and stacks of books",
    "url": "https://www.pinterest.com/pin/1128714725386431405/"
   },
+  "1128714725386440314": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1128714725386440314",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an image of a web page with notification settings",
+   "url": "https://www.pinterest.com/pin/1128714725386440314/"
+  },
   "1128714725386445127": {
    "categories": [
     "education"
@@ -136408,12 +136494,14 @@
   },
   "1128714725392221794": {
    "categories": [
-    "components"
+    "components",
+    "forms-settings"
    ],
    "collected": "2026-12-08",
    "id": "1128714725392221794",
    "queries": [
-    "button ui design 2026"
+    "button ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the share and profile button in an iphone's settings section, which shows that you can use multiple options for sharing information",
    "url": "https://www.pinterest.com/pin/1128714725392221794/"
@@ -148243,6 +148331,18 @@
    "title": "a computer screen with several different types of web pages on the bottom right hand corner",
    "url": "https://www.pinterest.com/pin/1132022056372299250/"
   },
+  "1132022056372334486": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1132022056372334486",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the settings page for wordpress is shown in this screenshote image, which includes several",
+   "url": "https://www.pinterest.com/pin/1132022056372334486/"
+  },
   "1132022056372406295": {
    "categories": [
     "forms-settings"
@@ -148540,7 +148640,8 @@
    "collected": "2026-12-09",
    "id": "1132022056374003732",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the settings page for an application with green and white text, including two different types of buttons",
    "url": "https://www.pinterest.com/pin/1132022056374003732/"
@@ -154283,7 +154384,8 @@
    "collected": "2026-11-19",
    "id": "1136314549766893849",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "a computer screen with an appliance on it's display panel and buttons",
    "url": "https://www.pinterest.com/pin/1136314549766893849/"
@@ -158451,7 +158553,8 @@
     "ai-chat",
     "dark-mode",
     "landing-page",
-    "crypto-web3"
+    "crypto-web3",
+    "forms-settings"
    ],
    "collected": "2026-11-16",
    "id": "1138284874604701802",
@@ -158460,7 +158563,8 @@
     "ai assistant ui design 2026",
     "dark ui dashboard vibrant accents 2026",
     "landing page design 2026",
-    "web3 dashboard ui 2026"
+    "web3 dashboard ui 2026",
+    "settings page ui design 2026"
    ],
    "title": "Premium dark AI SaaS landing page featuring a futuristic dashboard, editorial typography, glowing AI illustration, analytics widgets, glassmorphism interface, and modern startup website design.",
    "url": "https://www.pinterest.com/pin/1138284874604701802/"
@@ -175666,6 +175770,18 @@
    "title": "three screens showing different types of webpages and the same type of website page",
    "url": "https://www.pinterest.com/pin/1146869861386662841/"
   },
+  "1146869861386782389": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "1146869861386782389",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "a screenshot of the myapp app showing how to log in and out of your account",
+   "url": "https://www.pinterest.com/pin/1146869861386782389/"
+  },
   "1146869861386796690": {
    "categories": [
     "dashboard"
@@ -180165,13 +180281,15 @@
   },
   "1148277236257585251": {
    "categories": [
-    "components"
+    "components",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "1148277236257585251",
    "queries": [
     "ui components design system 2026",
-    "button ui design 2026"
+    "button ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a website page with buttons and numbers",
    "url": "https://www.pinterest.com/pin/1148277236257585251/"
@@ -182614,13 +182732,15 @@
   },
   "1149543873662890515": {
    "categories": [
-    "ai-chat"
+    "ai-chat",
+    "forms-settings"
    ],
    "collected": "2026-12-01",
    "id": "1149543873662890515",
    "queries": [
     "colorful ai chat app ui 2026",
-    "ai assistant ui design 2026"
+    "ai assistant ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "A futuristic dark mode AI prompt engineering dashboard UI design created by HZ ArtVerse. The purple neon interface features translucent glassmorphism panels including an Advanced Prompt Editor, an AI Model Selector with ",
    "url": "https://www.pinterest.com/pin/1149543873662890515/"
@@ -189037,6 +189157,18 @@
    ],
    "title": "an image of a web page with mountains in the background",
    "url": "https://www.pinterest.com/pin/137008013661466613/"
+  },
+  "137008013661466652": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "137008013661466652",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the webpage is shown with several different types of information on it and also an email address",
+   "url": "https://www.pinterest.com/pin/137008013661466652/"
   },
   "137008013661466841": {
    "categories": [
@@ -196380,7 +196512,8 @@
    "collected": "2026-12-06",
    "id": "219691288069251716",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "a white and green computer screen with the words calm system on it",
    "url": "https://www.pinterest.com/pin/219691288069251716/"
@@ -211830,7 +211963,8 @@
     "navigation",
     "dashboard",
     "dark-mode",
-    "data-viz"
+    "data-viz",
+    "forms-settings"
    ],
    "collected": "2026-12-04",
    "id": "256212666298875404",
@@ -211839,7 +211973,8 @@
     "admin dashboard ui 2026",
     "dark ui dashboard vibrant accents 2026",
     "analytics dashboard ui 2026",
-    "chart ui design 2026"
+    "chart ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the dashboard screen shows that you can use different devices",
    "url": "https://www.pinterest.com/pin/256212666298875404/"
@@ -216711,7 +216846,8 @@
    "id": "266064290483299555",
    "queries": [
     "colorful ui components design system 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a computer screen with many different things on it, including buttons and numbers",
    "url": "https://www.pinterest.com/pin/266064290483299555/"
@@ -216725,7 +216861,8 @@
    "id": "266064290483299718",
    "queries": [
     "colorful ui components design system 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a computer screen showing the user's profile and description information for each device",
    "url": "https://www.pinterest.com/pin/266064290483299718/"
@@ -218785,6 +218922,18 @@
    ],
    "title": "two screens showing the different types of ferris wheel",
    "url": "https://www.pinterest.com/pin/270004940133580368/"
+  },
+  "270075308903672957": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "270075308903672957",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "four black and white squares with the words settings on them",
+   "url": "https://www.pinterest.com/pin/270075308903672957/"
   },
   "270075308903674653": {
    "categories": [
@@ -227730,14 +227879,16 @@
   "285204588900294172": {
    "categories": [
     "dashboard",
-    "saas-web-app"
+    "saas-web-app",
+    "forms-settings"
    ],
    "collected": "2026-12-08",
    "id": "285204588900294172",
    "queries": [
     "admin dashboard ui 2026",
     "dashboard ui design 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a web page with many different things on the screen and in the background",
    "url": "https://www.pinterest.com/pin/285204588900294172/"
@@ -228058,6 +228209,18 @@
    "title": "This contains an image of: Give Every User a Space to Make Their Own with Free Profile UI Kits",
    "url": "https://www.pinterest.com/pin/286260120063537459/"
   },
+  "286260120063545572": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "286260120063545572",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an iphone screen showing the profile and profile options for people who are on their cell phones",
+   "url": "https://www.pinterest.com/pin/286260120063545572/"
+  },
   "286260120063545814": {
    "categories": [
     "health-fitness"
@@ -228117,6 +228280,18 @@
    ],
    "title": "an iphone screen with the text'verona now'on it",
    "url": "https://www.pinterest.com/pin/286260120063576419/"
+  },
+  "286260120063584185": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "286260120063584185",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "two iphone screens showing the same user's profile",
+   "url": "https://www.pinterest.com/pin/286260120063584185/"
   },
   "286260120063591766": {
    "categories": [
@@ -228351,7 +228526,8 @@
    "collected": "2026-12-07",
    "id": "286260120063676843",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the app is designed to look like a mobile phone with an image of a man's face on it",
    "url": "https://www.pinterest.com/pin/286260120063676843/"
@@ -228443,6 +228619,18 @@
    ],
    "title": "This contains an image of: Personal Portfolio Website Figma UIUX Design | Web Design | UI Design | UX Design",
    "url": "https://www.pinterest.com/pin/286260120063750436/"
+  },
+  "286260120063750681": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "286260120063750681",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "This contains an image of: Profile Page Ui Web",
+   "url": "https://www.pinterest.com/pin/286260120063750681/"
   },
   "286260120063758555": {
    "categories": [
@@ -250448,6 +250636,18 @@
    "title": "an image of a computer screen with text and numbers on the bottom right hand corner",
    "url": "https://www.pinterest.com/pin/387661480446694041/"
   },
+  "387661480446788469": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "387661480446788469",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "a screenshot of a web page with several people on it",
+   "url": "https://www.pinterest.com/pin/387661480446788469/"
+  },
   "387661480446886418": {
    "categories": [
     "data-viz"
@@ -255186,7 +255386,8 @@
    "collected": "2026-11-19",
    "id": "415034921942730236",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the temperature gauge on an iphone screen",
    "url": "https://www.pinterest.com/pin/415034921942730236/"
@@ -257550,12 +257751,14 @@
   },
   "426505027238108854": {
    "categories": [
-    "components"
+    "components",
+    "forms-settings"
    ],
    "collected": "2026-11-22",
    "id": "426505027238108854",
    "queries": [
-    "ui card design 2026"
+    "ui card design 2026",
+    "settings page ui design 2026"
    ],
    "title": "High-conversion landing page design featuring a clean layout, persuasive call-to-action buttons, and engaging visuals.",
    "url": "https://www.pinterest.com/pin/426505027238108854/"
@@ -261985,7 +262188,8 @@
     "calendar app ui design 2026",
     "colorful ui components design system 2026",
     "ui components design system 2026",
-    "dashboard ui design 2026"
+    "dashboard ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a desktop calendar with mountains in the background and clouds in the foreground",
    "url": "https://www.pinterest.com/pin/449163762855768185/"
@@ -291348,7 +291552,8 @@
     "product page ui design 2026",
     "neubrutalism ui design 2026",
     "web app interface design 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "two screens showing different views of the same area",
    "url": "https://www.pinterest.com/pin/518054763412709763/"
@@ -302575,7 +302780,8 @@
     "ai-chat",
     "micro-interactions",
     "mobile-app",
-    "onboarding-auth"
+    "onboarding-auth",
+    "forms-settings"
    ],
    "collected": "2026-11-16",
    "id": "569846159122451357",
@@ -302584,7 +302790,8 @@
     "colorful ai chat app ui 2026",
     "colorful micro interactions ui 2026",
     "ios app ui 2026",
-    "onboarding screens ui 2026"
+    "onboarding screens ui 2026",
+    "settings page ui design 2026"
    ],
    "title": "an iphone screen with the text meet wabi, the first personal software platform",
    "url": "https://www.pinterest.com/pin/569846159122451357/"
@@ -303057,7 +303264,8 @@
    "queries": [
     "ai assistant ui design 2026",
     "web app interface design 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "the website is designed to look like it could be used in an electronic device store",
    "url": "https://www.pinterest.com/pin/571886852704284642/"
@@ -323700,6 +323908,18 @@
    "title": "three mobile screens showing different types of credit cards and the same amount of people's money",
    "url": "https://www.pinterest.com/pin/636274253627345432/"
   },
+  "636274253627588406": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "636274253627588406",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "a screenshot of the settings page in google's new search console, which allows users to select what they are looking for",
+   "url": "https://www.pinterest.com/pin/636274253627588406/"
+  },
   "636274253649578859": {
    "categories": [
     "health-fitness"
@@ -333719,6 +333939,18 @@
    "title": "an image of a web page with different types of buttons and numbers on the screen",
    "url": "https://www.pinterest.com/pin/668292032251208264/"
   },
+  "668292032251208265": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "668292032251208265",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "two screens showing the settings for an app",
+   "url": "https://www.pinterest.com/pin/668292032251208265/"
+  },
   "668362400994637855": {
    "categories": [
     "health-fitness"
@@ -341762,7 +341994,8 @@
     "web app interface design 2026",
     "colorful neubrutalism ui design 2026",
     "web3 dashboard ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an image of a screen with the text start the day with a clear picture",
    "url": "https://www.pinterest.com/pin/699465385922805466/"
@@ -347470,12 +347703,14 @@
   },
   "715650197072299929": {
    "categories": [
-    "social"
+    "social",
+    "forms-settings"
    ],
    "collected": "2026-11-20",
    "id": "715650197072299929",
    "queries": [
-    "social media app ui design 2026"
+    "social media app ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/715650197072299929/"
@@ -375643,6 +375878,18 @@
    "title": "an image of a website page for real estate agent",
    "url": "https://www.pinterest.com/pin/818458932327049737/"
   },
+  "818529301071282919": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "818529301071282919",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an iphone screen with the settings section open, and someone's profile on it",
+   "url": "https://www.pinterest.com/pin/818529301071282919/"
+  },
   "818529301071282958": {
    "categories": [
     "typography"
@@ -377051,7 +377298,8 @@
     "ui card design 2026",
     "mobile app ui design 2026",
     "task management app ui 2026",
-    "checkout ui design 2026"
+    "checkout ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "dashboard profile dropdown ui",
    "url": "https://www.pinterest.com/pin/823877325628738668/"
@@ -407080,6 +407328,18 @@
    "title": "the game has many different colored objects on it's back cover, and there is no image here",
    "url": "https://www.pinterest.com/pin/89649848824433958/"
   },
+  "89649848824695859": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "89649848824695859",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the screens are showing different types of people's social profiles and their names",
+   "url": "https://www.pinterest.com/pin/89649848824695859/"
+  },
   "89649848824727021": {
    "categories": [
     "data-viz"
@@ -420455,6 +420715,18 @@
    "title": "A wide light panel titled Property Object holding three side-by-side property cards, each with a different white modern house, a For Rent tag, rating, price, address and spec chips.",
    "url": "https://www.pinterest.com/pin/930204498055947274/"
   },
+  "930204498056029983": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "930204498056029983",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "A light rounded card titled Connected tools and services listing OpenAI, Stripe, Notion, Twilio and Shopify with round icons, short descriptions, and on or off toggle switches.",
+   "url": "https://www.pinterest.com/pin/930204498056029983/"
+  },
   "930204498056032174": {
    "categories": [
     "data-viz"
@@ -432942,7 +433214,8 @@
    "collected": "2026-12-09",
    "id": "962151907934260650",
    "queries": [
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an iphone screen with the text john do's font feedback is in on refer",
    "url": "https://www.pinterest.com/pin/962151907934260650/"
@@ -445140,6 +445413,18 @@
    ],
    "title": "Viora pricing page with a centered heading, a billing toggle and two rounded Free and Pro plan cards.",
    "url": "https://www.pinterest.com/pin/993395630329107252/"
+  },
+  "993395630329108916": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-09",
+   "id": "993395630329108916",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "VidBee about screen with a beehive app icon, version badge, update switch, community sharing controls and resource links.",
+   "url": "https://www.pinterest.com/pin/993395630329108916/"
   },
   "993465999059289960": {
    "categories": [
