@@ -85058,13 +85058,15 @@
   },
   "1102256077591672283": {
    "categories": [
-    "mobile-app"
+    "mobile-app",
+    "forms-settings"
    ],
    "collected": "2026-12-04",
    "id": "1102256077591672283",
    "queries": [
     "mobile app ui design 2026",
-    "ios app ui 2026"
+    "ios app ui 2026",
+    "settings page ui design 2026"
    ],
    "title": "someone is holding up their cell phone to play the music on it's screen",
    "url": "https://www.pinterest.com/pin/1102256077591672283/"
@@ -105313,12 +105315,14 @@
   },
   "1111404014320023019": {
    "categories": [
-    "onboarding-auth"
+    "onboarding-auth",
+    "forms-settings"
    ],
    "collected": "2026-11-16",
    "id": "1111404014320023019",
    "queries": [
-    "login signup ui design 2026"
+    "login signup ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "a computer screen with the word srr on it and a red sky in the background",
    "url": "https://www.pinterest.com/pin/1111404014320023019/"
@@ -113231,6 +113235,18 @@
    "title": "two iphones displaying the various features of an activity volume app, with blurry background",
    "url": "https://www.pinterest.com/pin/1114781714045651032/"
   },
+  "1114781714045664154": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "1114781714045664154",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the settings and options for different devices",
+   "url": "https://www.pinterest.com/pin/1114781714045664154/"
+  },
   "1114781714045667430": {
    "categories": [
     "forms-settings"
@@ -114320,6 +114336,18 @@
    ],
    "title": "the buttons are clearly visible for all of us to see on their own website or app",
    "url": "https://www.pinterest.com/pin/1114781714049704305/"
+  },
+  "1114781714049809757": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "1114781714049809757",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the settings page for wordpress's new website, which is now open to all users",
+   "url": "https://www.pinterest.com/pin/1114781714049809757/"
   },
   "1114781714049863562": {
    "categories": [
@@ -154103,6 +154131,18 @@
    "title": "a screenshot of the settings page in google search console, with several options to choose from",
    "url": "https://www.pinterest.com/pin/1132022056373637635/"
   },
+  "1132022056373637672": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "1132022056373637672",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the profile settings page for wordpress",
+   "url": "https://www.pinterest.com/pin/1132022056373637672/"
+  },
   "1132022056373681587": {
    "categories": [
     "ai-chat",
@@ -158971,6 +159011,18 @@
    ],
    "title": "an image of a computer screen with folders and other items on the webpage",
    "url": "https://www.pinterest.com/pin/1136314549759473391/"
+  },
+  "1136314549759668434": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "1136314549759668434",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an image of a website page with the name and number of people on it,",
+   "url": "https://www.pinterest.com/pin/1136314549759668434/"
   },
   "1136314549759688761": {
    "categories": [
@@ -188454,6 +188506,18 @@
    "title": "A four-cell grid showing wallet cards, a movie ticket, a tag field and a glass switch.",
    "url": "https://www.pinterest.com/pin/1148488342523091146/"
   },
+  "1148488342523257737": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "1148488342523257737",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "A light settings screen with a sidebar and a members list.",
+   "url": "https://www.pinterest.com/pin/1148488342523257737/"
+  },
   "1148488342523292583": {
    "categories": [
     "ecommerce"
@@ -191305,6 +191369,18 @@
    ],
    "title": "three iphones displaying different food items on the same screen, one with an app",
    "url": "https://www.pinterest.com/pin/1151584567221426356/"
+  },
+  "1151584567233082867": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "1151584567233082867",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "six screens showing the user's settings for their website, and how to use them",
+   "url": "https://www.pinterest.com/pin/1151584567233082867/"
   },
   "1151584567233155591": {
    "categories": [
@@ -267222,6 +267298,18 @@
    "title": "Time Capsule Form is a free animated React + Tailwind letter-to-the-future form from mebius.design that sets an opening date, counts words, attaches a photo and voice note and seals it.",
    "url": "https://www.pinterest.com/pin/415879346864990164/"
   },
+  "415879346865001299": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "415879346865001299",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "Account Settings Form is a free animated React + Tailwind settings dialog from mebius.design that edits profile, security and preferences, counts unsaved changes and can revert them.",
+   "url": "https://www.pinterest.com/pin/415879346865001299/"
+  },
   "415879346865008795": {
    "categories": [
     "forms-settings"
@@ -279076,7 +279164,8 @@
    "id": "4593319892427473536",
    "queries": [
     "smart home app ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "settings page ui design 2026"
    ],
    "title": "an iphone screenshot showing the temperature and location of different rooms in each room, including two",
    "url": "https://www.pinterest.com/pin/4593319892427473536/"
@@ -332582,7 +332671,8 @@
     "mobile-app",
     "data-viz",
     "media-music",
-    "components"
+    "components",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "616219161557730662",
@@ -332605,7 +332695,8 @@
     "mobile app ui design 2026",
     "chart ui design 2026",
     "music app ui design 2026",
-    "ui card design 2026"
+    "ui card design 2026",
+    "settings page ui design 2026"
    ],
    "title": "Hi friends! 🚀 I’ve created a fresh web design concept for a marketplace of 3D objects and animations. My goal was to capture modernity, usability, and creativity in every detail. I’d love to hear your feedback — share yo",
    "url": "https://www.pinterest.com/pin/616219161557730662/"
@@ -338179,7 +338270,8 @@
     "glassmorphism",
     "data-viz",
     "color-palettes",
-    "micro-interactions"
+    "micro-interactions",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "631066966603085378",
@@ -338187,7 +338279,8 @@
     "glassmorphism ui 2026",
     "data visualization ui 2026",
     "gradient ui design 2026",
-    "ui animation 2026"
+    "ui animation 2026",
+    "settings page ui design 2026"
    ],
    "title": "a computer screen with various app icons displayed on the monitor and in front of it",
    "url": "https://www.pinterest.com/pin/631066966603085378/"
@@ -345632,6 +345725,18 @@
    ],
    "title": "four different web pages with multiple colors on them",
    "url": "https://www.pinterest.com/pin/651403533588689209/"
+  },
+  "651473902359303225": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "651473902359303225",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "an iphone with settings on the screen",
+   "url": "https://www.pinterest.com/pin/651473902359303225/"
   },
   "651473902371568952": {
    "categories": [
@@ -357401,6 +357506,18 @@
    ],
    "title": "an iphone screen with music player on it",
    "url": "https://www.pinterest.com/pin/695806211220854076/"
+  },
+  "695946948694283682": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "695946948694283682",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "the daily design challenge for day 7 settings page",
+   "url": "https://www.pinterest.com/pin/695946948694283682/"
   },
   "695946948714843452": {
    "categories": [
@@ -433130,6 +433247,18 @@
    "title": "two iphones with the same price on them, both showing different colors and numbers",
    "url": "https://www.pinterest.com/pin/911275305845098099/"
   },
+  "91127592460150237": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "91127592460150237",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "three smartphones with settings displayed on them, and the text setting is shown below",
+   "url": "https://www.pinterest.com/pin/91127592460150237/"
+  },
   "91127592460150245": {
    "categories": [
     "health-fitness"
@@ -448777,6 +448906,18 @@
    ],
    "title": "a black and white pricing sheet with red accents",
    "url": "https://www.pinterest.com/pin/951385490035006521/"
+  },
+  "951385490037706448": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-11",
+   "id": "951385490037706448",
+   "queries": [
+    "settings page ui design 2026"
+   ],
+   "title": "a screen shot of a web page with a person's profile on it",
+   "url": "https://www.pinterest.com/pin/951385490037706448/"
   },
   "951385490053319177": {
    "categories": [
