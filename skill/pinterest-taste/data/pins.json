@@ -12183,7 +12183,8 @@
     "typography",
     "components",
     "color-palettes",
-    "glassmorphism"
+    "glassmorphism",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "1030339221004936359",
@@ -12196,7 +12197,8 @@
     "font pairing ui 2026",
     "button ui design 2026",
     "gradient ui design 2026",
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "form ui design 2026"
    ],
    "title": "the text reads, let me glow add a fancy border glow highlights with or without hover animation",
    "url": "https://www.pinterest.com/pin/1030339221004936359/"
@@ -55229,7 +55231,8 @@
    "categories": [
     "landing-page",
     "ai-chat",
-    "typography"
+    "typography",
+    "forms-settings"
    ],
    "collected": "2026-11-17",
    "id": "1090715603523758649",
@@ -55237,7 +55240,8 @@
     "saas landing page 2026",
     "ai saas dashboard ui 2026",
     "landing page design 2026",
-    "font pairing ui 2026"
+    "font pairing ui 2026",
+    "form ui design 2026"
    ],
    "title": "the web page for bloomwork shows an image of a grassy field with trees in the background",
    "url": "https://www.pinterest.com/pin/1090715603523758649/"
@@ -112656,7 +112660,8 @@
    "id": "1111404014320023019",
    "queries": [
     "login signup ui design 2026",
-    "settings page ui design 2026"
+    "settings page ui design 2026",
+    "form ui design 2026"
    ],
    "title": "a computer screen with the word srr on it and a red sky in the background",
    "url": "https://www.pinterest.com/pin/1111404014320023019/"
@@ -119839,13 +119844,15 @@
   "1114289132841649922": {
    "categories": [
     "onboarding-auth",
-    "components"
+    "components",
+    "forms-settings"
    ],
    "collected": "2026-12-04",
    "id": "1114289132841649922",
    "queries": [
     "login signup ui design 2026",
-    "button ui design 2026"
+    "button ui design 2026",
+    "form ui design 2026"
    ],
    "title": "an iphone screen with the sign in button highlighted on it's black back ground",
    "url": "https://www.pinterest.com/pin/1114289132841649922/"
@@ -136150,6 +136157,18 @@
    "title": "the website design is designed to look like it could be used for an application or presentation",
    "url": "https://www.pinterest.com/pin/1121959326108462720/"
   },
+  "1121959326108633613": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "1121959326108633613",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "a web page with the words discuss your chemical solution needs and an image of a phone",
+   "url": "https://www.pinterest.com/pin/1121959326108633613/"
+  },
   "1122029694686331468": {
    "categories": [
     "dark-mode"
@@ -143573,6 +143592,18 @@
    "title": "a black and white photo with the words ready to start? on it's screen",
    "url": "https://www.pinterest.com/pin/1126462925582642395/"
   },
+  "1126462925582655488": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "1126462925582655488",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "an image of a web page with the words every project starts with a plan",
+   "url": "https://www.pinterest.com/pin/1126462925582655488/"
+  },
   "1126462925582724489": {
    "categories": [
     "forms-settings"
@@ -143584,6 +143615,18 @@
    ],
    "title": "the payment request form is shown in blue and white, with an empty space for text",
    "url": "https://www.pinterest.com/pin/1126462925582724489/"
+  },
+  "1126462925582755225": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "1126462925582755225",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "the landing page for contact us, which includes an image of a woman with glasses",
+   "url": "https://www.pinterest.com/pin/1126462925582755225/"
   },
   "1126462925582756865": {
    "categories": [
@@ -156184,13 +156227,15 @@
   "1130825787703897519": {
    "categories": [
     "illustration-3d",
-    "real-estate"
+    "real-estate",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "1130825787703897519",
    "queries": [
     "3d website design 2026",
-    "real estate app ui 2026"
+    "real estate app ui 2026",
+    "form ui design 2026"
    ],
    "title": "an image of a home page on a computer screen with the word moxa above it",
    "url": "https://www.pinterest.com/pin/1130825787703897519/"
@@ -178002,6 +178047,18 @@
    "title": "two screens showing different things on the same screen, one with an orange and pink background",
    "url": "https://www.pinterest.com/pin/1138988562050287110/"
   },
+  "1138988562053062694": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "1138988562053062694",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "the website is designed to look like it has two hands reaching for each other",
+   "url": "https://www.pinterest.com/pin/1138988562053062694/"
+  },
   "1139058930787158599": {
    "categories": [
     "micro-interactions"
@@ -191253,7 +191310,8 @@
     "data-viz",
     "travel-booking",
     "wearables",
-    "dashboard"
+    "dashboard",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "1145532855388728551",
@@ -191288,7 +191346,8 @@
     "colorful data visualization ui 2026",
     "colorful travel app ui design 2026",
     "smart home app ui 2026",
-    "colorful dashboard ui design 2026"
+    "colorful dashboard ui design 2026",
+    "form ui design 2026"
    ],
    "title": "a computer screen with the word cross - border finance on it and a world map in the background",
    "url": "https://www.pinterest.com/pin/1145532855388728551/"
@@ -197428,6 +197487,18 @@
    ],
    "title": "the dashboard screen shows that healthcare performance is up to $ 2, 350 per month",
    "url": "https://www.pinterest.com/pin/1146869861400126299/"
+  },
+  "1146869861400138313": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "1146869861400138313",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "a blue and white credit card with the word navos written in chinese on it",
+   "url": "https://www.pinterest.com/pin/1146869861400138313/"
   },
   "1146869861400190985": {
    "categories": [
@@ -218764,13 +218835,15 @@
   "219691288069289796": {
    "categories": [
     "glassmorphism",
-    "color-palettes"
+    "color-palettes",
+    "forms-settings"
    ],
    "collected": "2026-12-16",
    "id": "219691288069289796",
    "queries": [
     "glassmorphism ui 2026",
-    "ui color palette 2026"
+    "ui color palette 2026",
+    "form ui design 2026"
    ],
    "title": "a person is holding up a tablet with the screen showing different colors and shapes on it",
    "url": "https://www.pinterest.com/pin/219691288069289796/"
@@ -267511,12 +267584,14 @@
   },
   "325033298132297487": {
    "categories": [
-    "landing-page"
+    "landing-page",
+    "forms-settings"
    ],
    "collected": "2026-11-22",
    "id": "325033298132297487",
    "queries": [
-    "landing page design 2026"
+    "landing page design 2026",
+    "form ui design 2026"
    ],
    "title": "an image of a website page with the words start your journey",
    "url": "https://www.pinterest.com/pin/325033298132297487/"
@@ -269026,7 +269101,8 @@
     "glassmorphism",
     "color-palettes",
     "illustration-3d",
-    "saas-web-app"
+    "saas-web-app",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "333759022406800725",
@@ -269059,7 +269135,8 @@
     "colorful 3d illustration ui app 2026",
     "colorful music app ui design 2026",
     "streaming app ui 2026",
-    "colorful saas web app ui 2026"
+    "colorful saas web app ui 2026",
+    "form ui design 2026"
    ],
    "title": "an image of a green background with the words everything starts with a light",
    "url": "https://www.pinterest.com/pin/333759022406800725/"
@@ -282039,7 +282116,8 @@
    "categories": [
     "glassmorphism",
     "color-palettes",
-    "typography"
+    "typography",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "377317275054474235",
@@ -282047,7 +282125,8 @@
     "colorful glassmorphism ui 2026",
     "glassmorphism ui 2026",
     "gradient ui design 2026",
-    "typography web design 2026"
+    "typography web design 2026",
+    "form ui design 2026"
    ],
    "title": "the word clarity engine is displayed on a computer screen",
    "url": "https://www.pinterest.com/pin/377317275054474235/"
@@ -308594,6 +308673,18 @@
    "title": "This contains an image of: Meta’s Malibu 2 Smartwatch: - Tech Hub Latest",
    "url": "https://www.pinterest.com/pin/4598456799289510976/"
   },
+  "4598456816864160064": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "4598456816864160064",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "the homepage for booking form",
+   "url": "https://www.pinterest.com/pin/4598456816864160064/"
+  },
   "4598456829677410688": {
    "categories": [
     "social"
@@ -313711,6 +313802,18 @@
    ],
    "title": "This contains an image of: Best Smartwatches with Dual-Band GPS in 2026",
    "url": "https://www.pinterest.com/pin/4603241871091709248/"
+  },
+  "4603241873440243008": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "4603241873440243008",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "the sign in to your account form is displayed on a white background with blue accents",
+   "url": "https://www.pinterest.com/pin/4603241873440243008/"
   },
   "4603241884176831808": {
    "categories": [
@@ -350554,7 +350657,8 @@
     "saas-web-app",
     "portfolio",
     "ecommerce",
-    "ai-chat"
+    "ai-chat",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "582582901846145793",
@@ -350571,7 +350675,8 @@
     "colorful portfolio website design 2026",
     "colorful typography web design 2026",
     "colorful saas web app ui 2026",
-    "ai saas dashboard ui 2026"
+    "ai saas dashboard ui 2026",
+    "form ui design 2026"
    ],
    "title": "Tall AI model website homepage showing hero section, logo strip, API and playground feature cards, and document ingestion section",
    "url": "https://www.pinterest.com/pin/582582901846145793/"
@@ -379342,7 +379447,8 @@
     "gradient ui design 2026",
     "colorful data visualization ui 2026",
     "smart home app ui 2026",
-    "ai assistant ui design 2026"
+    "ai assistant ui design 2026",
+    "form ui design 2026"
    ],
    "title": "an image of a web page with the word drive your on it's screen",
    "url": "https://www.pinterest.com/pin/659566307961545234/"
@@ -390106,6 +390212,18 @@
    "title": "an image of a woman doing yoga on her phone and in front of the screen",
    "url": "https://www.pinterest.com/pin/698902435971202838/"
   },
+  "698972804696829917": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "698972804696829917",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "a computer screen displaying the login page",
+   "url": "https://www.pinterest.com/pin/698972804696829917/"
+  },
   "698972804697468645": {
    "categories": [
     "pricing"
@@ -391242,6 +391360,18 @@
    ],
    "title": "an app showing the different levels of energy",
    "url": "https://www.pinterest.com/pin/702209766939028252/"
+  },
+  "702209766939995810": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "702209766939995810",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "This contains an image of:",
+   "url": "https://www.pinterest.com/pin/702209766939995810/"
   },
   "702209766940069127": {
    "categories": [
@@ -415298,7 +415428,8 @@
     "micro-interactions",
     "wearables",
     "social",
-    "color-palettes"
+    "color-palettes",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "775745104609733201",
@@ -415342,7 +415473,8 @@
     "ui components design system 2026",
     "gradient ui design 2026",
     "colorful real estate app ui 2026",
-    "colorful fintech app ui 2026"
+    "colorful fintech app ui 2026",
+    "form ui design 2026"
    ],
    "title": "the landing page for an app that is designed to look like a website",
    "url": "https://www.pinterest.com/pin/775745104609733201/"
@@ -437419,6 +437551,18 @@
    ],
    "title": "four different color palettes for logos",
    "url": "https://www.pinterest.com/pin/849491548495076372/"
+  },
+  "849491548496008051": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-16",
+   "id": "849491548496008051",
+   "queries": [
+    "form ui design 2026"
+   ],
+   "title": "an image of a desert scene with the text create your account to unleash your dreams",
+   "url": "https://www.pinterest.com/pin/849491548496008051/"
   },
   "849491548511445193": {
    "categories": [
@@ -480455,7 +480599,8 @@
     "bento grid ui design 2026",
     "ui card design 2026",
     "onboarding screens ui 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "form ui design 2026"
    ],
    "title": "the text message is being displayed on an iphone screen, and it appears to be reading lablabs",
    "url": "https://www.pinterest.com/pin/936537685034607206/"
