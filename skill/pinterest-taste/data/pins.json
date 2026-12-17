@@ -674,7 +674,7 @@
    "queries": [
     "button ui design 2026"
    ],
-   "title": "",
+   "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/1001347298394638885/"
   },
   "100134791710088421": {
@@ -133350,12 +133350,14 @@
   },
   "1120974163523915888": {
    "categories": [
-    "micro-interactions"
+    "micro-interactions",
+    "components"
    ],
    "collected": "2026-11-18",
    "id": "1120974163523915888",
    "queries": [
-    "micro interactions ui 2026"
+    "micro interactions ui 2026",
+    "button ui design 2026"
    ],
    "title": "an iphone screen showing the time and location of its camera, which is displayed below",
    "url": "https://www.pinterest.com/pin/1120974163523915888/"
@@ -181988,6 +181990,18 @@
    "title": "a bunch of buttons that are connected to each other",
    "url": "https://www.pinterest.com/pin/1142577367996464987/"
   },
+  "1142577367996541678": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-17",
+   "id": "1142577367996541678",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "two blue buttons on a black background",
+   "url": "https://www.pinterest.com/pin/1142577367996541678/"
+  },
   "1142577367996723930": {
    "categories": [
     "ecommerce"
@@ -219728,6 +219742,18 @@
    ],
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/219691288069346405/"
+  },
+  "219691288069346574": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-17",
+   "id": "219691288069346574",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "the buttons are clearly visible for all of us to see on their own device,",
+   "url": "https://www.pinterest.com/pin/219691288069346574/"
   },
   "219691288069346606": {
    "categories": [
@@ -305725,6 +305751,18 @@
    "title": "This contains an image of: Website Design for Live Streaming Control Platform",
    "url": "https://www.pinterest.com/pin/4594164333688840512/"
   },
+  "4594234640787983936": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-17",
+   "id": "4594234640787983936",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "This contains an image of: Liquid Glass in the Browser",
+   "url": "https://www.pinterest.com/pin/4594234640787983936/"
+  },
   "4594234666238690176": {
    "categories": [
     "typography"
@@ -390397,7 +390435,8 @@
     "ai-chat",
     "dark-mode",
     "media-music",
-    "dashboard"
+    "dashboard",
+    "components"
    ],
    "collected": "2026-11-15",
    "id": "694469205080245706",
@@ -390412,7 +390451,8 @@
     "colorful music app ui design 2026",
     "onboarding screens ui 2026",
     "colorful dashboard ui design 2026",
-    "ios app ui 2026"
+    "ios app ui 2026",
+    "button ui design 2026"
    ],
    "title": "three iphone screens with the text good morning, afternoon maria and good evening mara on them",
    "url": "https://www.pinterest.com/pin/694469205080245706/"
