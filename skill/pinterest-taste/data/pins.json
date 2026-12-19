@@ -10107,7 +10107,8 @@
    "categories": [
     "glassmorphism",
     "illustration-3d",
-    "mobile-app"
+    "mobile-app",
+    "forms-settings"
    ],
    "collected": "2026-12-07",
    "id": "1025343040191100352",
@@ -10116,7 +10117,8 @@
     "colorful glassmorphism ui 2026",
     "colorful 3d illustration ui app 2026",
     "3d illustration ui app 2026",
-    "android app ui design 2026"
+    "android app ui design 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "Modern Figma Dashboard Templates | Boost Your UI Design",
    "url": "https://www.pinterest.com/pin/1025343040191100352/"
@@ -10426,12 +10428,14 @@
   },
   "1025905990123487064": {
    "categories": [
-    "color-palettes"
+    "color-palettes",
+    "forms-settings"
    ],
    "collected": "2026-11-26",
    "id": "1025905990123487064",
    "queries": [
-    "gradient ui design 2026"
+    "gradient ui design 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "Dark-themed UI presentation slide showing two sections with bright gradient color palettes for a mobile app landing page. On the left, a light card displays accent colors like violet, blue, and lavender with hex codes (#",
    "url": "https://www.pinterest.com/pin/1025905990123487064/"
@@ -31048,7 +31052,8 @@
     "wearables",
     "health-fitness",
     "saas-web-app",
-    "data-viz"
+    "data-viz",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "1067705024179937418",
@@ -31063,7 +31068,8 @@
     "fitness app ui design 2026",
     "colorful data visualization ui 2026",
     "data visualization ui 2026",
-    "ios app ui 2026"
+    "ios app ui 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "Wearable health tracking mobile app featuring a smart device interface, health metrics, fitness tracking information, and modern mobile UX design.",
    "url": "https://www.pinterest.com/pin/1067705024179937418/"
@@ -49371,14 +49377,16 @@
   "1087197166331372601": {
    "categories": [
     "illustration-3d",
-    "neubrutalism"
+    "neubrutalism",
+    "forms-settings"
    ],
    "collected": "2026-12-07",
    "id": "1087197166331372601",
    "queries": [
     "colorful 3d illustration ui app 2026",
     "neubrutalism ui design 2026",
-    "3d illustration ui app 2026"
+    "3d illustration ui app 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "an abstract background with different shapes and colors",
    "url": "https://www.pinterest.com/pin/1087197166331372601/"
@@ -92125,14 +92133,16 @@
    "categories": [
     "dark-mode",
     "micro-interactions",
-    "data-viz"
+    "data-viz",
+    "forms-settings"
    ],
    "collected": "2026-12-03",
    "id": "1102256077591590880",
    "queries": [
     "colorful dark mode ui 2026",
     "colorful micro interactions ui 2026",
-    "colorful data visualization ui 2026"
+    "colorful data visualization ui 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "an app with different colors and shapes on the screen, including buttons to select which color you want",
    "url": "https://www.pinterest.com/pin/1102256077591590880/"
@@ -137847,7 +137857,8 @@
     "onboarding-auth",
     "dashboard",
     "neubrutalism",
-    "social"
+    "social",
+    "forms-settings"
    ],
    "collected": "2026-11-18",
    "id": "1121959326106219593",
@@ -137861,7 +137872,8 @@
     "ios app ui 2026",
     "colorful dashboard ui design 2026",
     "colorful neubrutalism ui design 2026",
-    "colorful social media app ui design 2026"
+    "colorful social media app ui design 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "the screens are all different colors and shapes, but there is no image on them",
    "url": "https://www.pinterest.com/pin/1121959326106219593/"
@@ -189597,6 +189609,18 @@
    "title": "the food menu is displayed on top of a table with fruits and vegetables in it",
    "url": "https://www.pinterest.com/pin/1144125480381574488/"
   },
+  "1144125480381598758": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-19",
+   "id": "1144125480381598758",
+   "queries": [
+    "colorful settings page ui design 2026"
+   ],
+   "title": "an image of a website page with clouds in the background and text on it that reads good morning",
+   "url": "https://www.pinterest.com/pin/1144125480381598758/"
+  },
   "1144125480381614963": {
    "categories": [
     "saas-web-app",
@@ -220595,6 +220619,18 @@
    "title": "several different dashboards are displayed on a wall with the words deepflow above them",
    "url": "https://www.pinterest.com/pin/219691288069152139/"
   },
+  "219691288069155259": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-19",
+   "id": "219691288069155259",
+   "queries": [
+    "colorful settings page ui design 2026"
+   ],
+   "title": "a computer monitor sitting on top of a desk next to eggs and other items in front of it",
+   "url": "https://www.pinterest.com/pin/219691288069155259/"
+  },
   "219691288069155278": {
    "categories": [
     "dashboard"
@@ -222129,6 +222165,18 @@
    ],
    "title": "the home dashboard is shown with various lighting and appliance options, including wi - fi",
    "url": "https://www.pinterest.com/pin/219691288069331239/"
+  },
+  "219691288069331556": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-19",
+   "id": "219691288069331556",
+   "queries": [
+    "colorful settings page ui design 2026"
+   ],
+   "title": "two screens showing different functions for the user to use on their smartphones and tablets",
+   "url": "https://www.pinterest.com/pin/219691288069331556/"
   },
   "219691288069335656": {
    "categories": [
@@ -250072,7 +250120,8 @@
   "266064290483301586": {
    "categories": [
     "mobile-app",
-    "productivity"
+    "productivity",
+    "forms-settings"
    ],
    "collected": "2026-12-07",
    "id": "266064290483301586",
@@ -250080,7 +250129,8 @@
     "android app ui design 2026",
     "colorful task management app ui 2026",
     "task management app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "a smart phone displaying an app for real estate prices on the screen, with icons surrounding it",
    "url": "https://www.pinterest.com/pin/266064290483301586/"
@@ -252881,7 +252931,8 @@
    "categories": [
     "dashboard",
     "crypto-web3",
-    "saas-web-app"
+    "saas-web-app",
+    "forms-settings"
    ],
    "collected": "2026-11-28",
    "id": "270075308903694001",
@@ -252890,7 +252941,8 @@
     "web3 dashboard ui 2026",
     "dashboard ui design 2026",
     "web app interface design 2026",
-    "admin dashboard ui 2026"
+    "admin dashboard ui 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "the screen is displaying an app with multiple items and numbers on it, including credit cards",
    "url": "https://www.pinterest.com/pin/270075308903694001/"
@@ -273607,7 +273659,8 @@
    "categories": [
     "data-viz",
     "bento-grid",
-    "productivity"
+    "productivity",
+    "forms-settings"
    ],
    "collected": "2026-12-02",
    "id": "331436853852933520",
@@ -273615,7 +273668,8 @@
     "chart ui design 2026",
     "bento grid ui design 2026",
     "calendar app ui design 2026",
-    "data visualization ui 2026"
+    "data visualization ui 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "the numbers are arranged in rows to make it look like they have flowers on them",
    "url": "https://www.pinterest.com/pin/331436853852933520/"
@@ -286817,7 +286871,8 @@
     "colorful ai chat app ui 2026",
     "colorful music app ui design 2026",
     "colorful education app ui design 2026",
-    "chat messaging app ui 2026"
+    "chat messaging app ui 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "a cell phone with the words happy on it's screen and an emoticive smiley face",
    "url": "https://www.pinterest.com/pin/375417318960459173/"
@@ -329872,7 +329927,8 @@
    "categories": [
     "color-palettes",
     "travel-booking",
-    "saas-web-app"
+    "saas-web-app",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "462744930480955718",
@@ -329880,7 +329936,8 @@
     "colorful ui color palette 2026",
     "app color palette 2026",
     "colorful travel app ui design 2026",
-    "b2b saas ui design 2026"
+    "b2b saas ui design 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "three different shades of blue, orange and yellow on a white background with the same color scheme",
    "url": "https://www.pinterest.com/pin/462744930480955718/"
@@ -414786,7 +414843,8 @@
     "glassmorphism",
     "micro-interactions",
     "color-palettes",
-    "empty-states"
+    "empty-states",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "751960469073971265",
@@ -414796,7 +414854,8 @@
     "colorful micro interactions ui 2026",
     "gradient ui design 2026",
     "micro interactions ui 2026",
-    "colorful empty state ui design 2026"
+    "colorful empty state ui design 2026",
+    "colorful settings page ui design 2026"
    ],
    "title": "an iphone screen with different colors and text on the bottom right corner, along with two other screens that appear to be in chinese",
    "url": "https://www.pinterest.com/pin/751960469073971265/"
@@ -427856,6 +427915,18 @@
    ],
    "title": "the menu for an upcoming event is shown in this screenshote image, with text below it",
    "url": "https://www.pinterest.com/pin/793478028148234177/"
+  },
+  "793478028148615648": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-19",
+   "id": "793478028148615648",
+   "queries": [
+    "colorful settings page ui design 2026"
+   ],
+   "title": "the screenshot shows an image of different things on the screen, including buttons and text",
+   "url": "https://www.pinterest.com/pin/793478028148615648/"
   },
   "793478028150607137": {
    "categories": [
