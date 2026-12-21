@@ -43643,12 +43643,14 @@
   },
   "1083819466611826047": {
    "categories": [
-    "micro-interactions"
+    "micro-interactions",
+    "saas-web-app"
    ],
    "collected": "2026-12-21",
    "id": "1083819466611826047",
    "queries": [
-    "micro interactions ui 2026"
+    "micro interactions ui 2026",
+    "web app interface design 2026"
    ],
    "title": "the screenshot shows how to set up an app on your iphone or ipad with good money",
    "url": "https://www.pinterest.com/pin/1083819466611826047/"
@@ -50668,6 +50670,18 @@
    "title": "the login screen for an account",
    "url": "https://www.pinterest.com/pin/1087197166330520267/"
   },
+  "1087197166330532398": {
+   "categories": [
+    "saas-web-app"
+   ],
+   "collected": "2026-12-21",
+   "id": "1087197166330532398",
+   "queries": [
+    "web app interface design 2026"
+   ],
+   "title": "an image of a web page with the words welcome, allison",
+   "url": "https://www.pinterest.com/pin/1087197166330532398/"
+  },
   "1087197166330736277": {
    "categories": [
     "food-delivery"
@@ -52740,7 +52754,8 @@
     "micro-interactions",
     "mobile-app",
     "travel-booking",
-    "forms-settings"
+    "forms-settings",
+    "saas-web-app"
    ],
    "collected": "2026-11-14",
    "id": "1087900853741835050",
@@ -52754,7 +52769,8 @@
     "form ui design 2026",
     "micro interactions ui 2026",
     "mobile app ui design 2026",
-    "travel app ui design 2026"
+    "travel app ui design 2026",
+    "web app interface design 2026"
    ],
    "title": "an iphone with the message brows your dreams on it's screen and its image being viewed from above",
    "url": "https://www.pinterest.com/pin/1087900853741835050/"
@@ -57082,6 +57098,18 @@
    "title": "a screenshot of the settings page on facebook",
    "url": "https://www.pinterest.com/pin/1090011916104334087/"
   },
+  "1090011916105001101": {
+   "categories": [
+    "saas-web-app"
+   ],
+   "collected": "2026-12-21",
+   "id": "1090011916105001101",
+   "queries": [
+    "web app interface design 2026"
+   ],
+   "title": "the employee management system is displayed in this screenshote, and it appears to be on",
+   "url": "https://www.pinterest.com/pin/1090011916105001101/"
+  },
   "1090082284808205687": {
    "categories": [
     "ecommerce"
@@ -57445,7 +57473,8 @@
     "mobile-app",
     "travel-booking",
     "social",
-    "ecommerce"
+    "ecommerce",
+    "saas-web-app"
    ],
    "collected": "2026-12-01",
    "id": "1090293391091538012",
@@ -57455,7 +57484,8 @@
     "mobile app ui design 2026",
     "booking app ui 2026",
     "social media app ui design 2026",
-    "shopping app ui 2026"
+    "shopping app ui 2026",
+    "web app interface design 2026"
    ],
    "title": "the library app on an iphone",
    "url": "https://www.pinterest.com/pin/1090293391091538012/"
@@ -91563,7 +91593,8 @@
     "task management app ui 2026",
     "colorful bento grid ui design 2026",
     "bento grid ui design 2026",
-    "analytics dashboard ui 2026"
+    "analytics dashboard ui 2026",
+    "web app interface design 2026"
    ],
    "title": "the dashboard for project dashboard is displayed on an iphone screen, with colorful background and text",
    "url": "https://www.pinterest.com/pin/1101693127633164766/"
@@ -105031,7 +105062,8 @@
     "colorful saas web app ui 2026",
     "ui components design system 2026",
     "form ui design 2026",
-    "colorful ui components design system 2026"
+    "colorful ui components design system 2026",
+    "web app interface design 2026"
    ],
    "title": "an image of a website page with the title'what are we building? '",
    "url": "https://www.pinterest.com/pin/1107181889671629900/"
@@ -115267,6 +115299,18 @@
    ],
    "title": "the hotel app uip is displayed on a green couch with text reading hotel boarding app ui",
    "url": "https://www.pinterest.com/pin/1110348483170026568/"
+  },
+  "1110348483170366654": {
+   "categories": [
+    "saas-web-app"
+   ],
+   "collected": "2026-12-21",
+   "id": "1110348483170366654",
+   "queries": [
+    "web app interface design 2026"
+   ],
+   "title": "the dashboard screen is shown with icons and data on it's side, as well as",
+   "url": "https://www.pinterest.com/pin/1110348483170366654/"
   },
   "1110418851911479895": {
    "categories": [
@@ -128772,14 +128816,16 @@
   "1114852082782564246": {
    "categories": [
     "productivity",
-    "mobile-app"
+    "mobile-app",
+    "saas-web-app"
    ],
    "collected": "2026-11-15",
    "id": "1114852082782564246",
    "queries": [
     "notes app ui 2026",
     "task management app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "web app interface design 2026"
    ],
    "title": "someone is holding up their iphone to show the message'today'on its screen",
    "url": "https://www.pinterest.com/pin/1114852082782564246/"
@@ -142724,14 +142770,16 @@
    "categories": [
     "empty-states",
     "onboarding-auth",
-    "productivity"
+    "productivity",
+    "saas-web-app"
    ],
    "collected": "2026-12-06",
    "id": "1121959326107786072",
    "queries": [
     "empty state ui design 2026",
     "onboarding screens ui 2026",
-    "notes app ui 2026"
+    "notes app ui 2026",
+    "web app interface design 2026"
    ],
    "title": "This contains an image of: Pin by João Munhoz on Design in 2026 | Interactive web design, Portfolio web design, Web design",
    "url": "https://www.pinterest.com/pin/1121959326107786072/"
@@ -152063,12 +152111,14 @@
   },
   "1126533294327311634": {
    "categories": [
-    "components"
+    "components",
+    "saas-web-app"
    ],
    "collected": "2026-12-20",
    "id": "1126533294327311634",
    "queries": [
-    "ui card design 2026"
+    "ui card design 2026",
+    "web app interface design 2026"
    ],
    "title": "four different webpages are shown with the same color scheme as they appear in this image",
    "url": "https://www.pinterest.com/pin/1126533294327311634/"
@@ -187842,12 +187892,14 @@
   },
   "1140607043166853014": {
    "categories": [
-    "neubrutalism"
+    "neubrutalism",
+    "saas-web-app"
    ],
    "collected": "2026-12-20",
    "id": "1140607043166853014",
    "queries": [
-    "neubrutalism ui design 2026"
+    "neubrutalism ui design 2026",
+    "web app interface design 2026"
    ],
    "title": "Explore nadi, a modern digital product concept crafted with clean design systems, bento grid layouts, and high-performance UX. Designed by dpopstudio. Website: https://dpopstudio.co",
    "url": "https://www.pinterest.com/pin/1140607043166853014/"
@@ -221229,6 +221281,18 @@
    "title": "two screenshots showing different types of web pages with the same image on them",
    "url": "https://www.pinterest.com/pin/148829962683940127/"
   },
+  "148970700170350059": {
+   "categories": [
+    "saas-web-app"
+   ],
+   "collected": "2026-12-21",
+   "id": "148970700170350059",
+   "queries": [
+    "web app interface design 2026"
+   ],
+   "title": "a computer screen with a diagram on it",
+   "url": "https://www.pinterest.com/pin/148970700170350059/"
+  },
   "14918242512698327": {
    "categories": [
     "empty-states",
@@ -229781,6 +229845,18 @@
    "title": "an image of a desktop calendar with icons on the screen and other items in it",
    "url": "https://www.pinterest.com/pin/219691288069353049/"
   },
+  "219691288069353616": {
+   "categories": [
+    "saas-web-app"
+   ],
+   "collected": "2026-12-21",
+   "id": "219691288069353616",
+   "queries": [
+    "web app interface design 2026"
+   ],
+   "title": "an image of a web page with icons",
+   "url": "https://www.pinterest.com/pin/219691288069353616/"
+  },
   "219691288069355464": {
    "categories": [
     "dashboard"
@@ -230580,12 +230656,14 @@
   },
   "220043131792693061": {
    "categories": [
-    "crypto-web3"
+    "crypto-web3",
+    "saas-web-app"
    ],
    "collected": "2026-12-21",
    "id": "220043131792693061",
    "queries": [
-    "web3 dashboard ui 2026"
+    "web3 dashboard ui 2026",
+    "web app interface design 2026"
    ],
    "title": "two screens showing the different types of people's profiles on their web pages",
    "url": "https://www.pinterest.com/pin/220043131792693061/"
@@ -243918,12 +243996,14 @@
   },
   "244461086019366578": {
    "categories": [
-    "data-viz"
+    "data-viz",
+    "saas-web-app"
    ],
    "collected": "2026-12-21",
    "id": "244461086019366578",
    "queries": [
-    "data visualization ui 2026"
+    "data visualization ui 2026",
+    "web app interface design 2026"
    ],
    "title": "the app is designed to look like it has many different buttons and numbers on it",
    "url": "https://www.pinterest.com/pin/244461086019366578/"
@@ -265860,6 +265940,18 @@
    ],
    "title": "three iphones with the text, how can i help today? on their screens",
    "url": "https://www.pinterest.com/pin/271060471320042284/"
+  },
+  "271060471320241973": {
+   "categories": [
+    "saas-web-app"
+   ],
+   "collected": "2026-12-21",
+   "id": "271060471320241973",
+   "queries": [
+    "web app interface design 2026"
+   ],
+   "title": "the dashboard screen is clean and ready to be used for all kinds of things in the world",
+   "url": "https://www.pinterest.com/pin/271060471320241973/"
   },
   "271271577552615252": {
    "categories": [
@@ -291864,7 +291956,8 @@
     "travel-booking",
     "ecommerce",
     "navigation",
-    "mobile-app"
+    "mobile-app",
+    "saas-web-app"
    ],
    "collected": "2026-11-22",
    "id": "352054895895345678",
@@ -291874,7 +291967,8 @@
     "website navigation menu design 2026",
     "travel app ui design 2026",
     "ios app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "web app interface design 2026"
    ],
    "title": "an iphone screen showing the app for travel",
    "url": "https://www.pinterest.com/pin/352054895895345678/"
@@ -302639,7 +302733,8 @@
     "components",
     "health-fitness",
     "forms-settings",
-    "dashboard"
+    "dashboard",
+    "saas-web-app"
    ],
    "collected": "2026-11-14",
    "id": "387098530492745311",
@@ -302664,7 +302759,8 @@
     "colorful ui components design system 2026",
     "health app ui 2026",
     "form ui design 2026",
-    "colorful dashboard ui design 2026"
+    "colorful dashboard ui design 2026",
+    "web app interface design 2026"
    ],
    "title": "two iphone screens with the same text on them, one showing an app for study typography",
    "url": "https://www.pinterest.com/pin/387098530492745311/"
@@ -393712,12 +393808,14 @@
   },
   "637259416073629843": {
    "categories": [
-    "travel-booking"
+    "travel-booking",
+    "saas-web-app"
    ],
    "collected": "2026-11-18",
    "id": "637259416073629843",
    "queries": [
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "web app interface design 2026"
    ],
    "title": "two mobile screens with the same image on one screen, and an app that is open to",
    "url": "https://www.pinterest.com/pin/637259416073629843/"
