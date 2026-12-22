@@ -43707,13 +43707,15 @@
   "1083819466611826047": {
    "categories": [
     "micro-interactions",
-    "saas-web-app"
+    "saas-web-app",
+    "components"
    ],
    "collected": "2026-12-21",
    "id": "1083819466611826047",
    "queries": [
     "micro interactions ui 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "button ui design 2026"
    ],
    "title": "the screenshot shows how to set up an app on your iphone or ipad with good money",
    "url": "https://www.pinterest.com/pin/1083819466611826047/"
@@ -51160,6 +51162,18 @@
    ],
    "title": "the pricing page for an app",
    "url": "https://www.pinterest.com/pin/1087197166332660747/"
+  },
+  "1087197166332874278": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1087197166332874278",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "an iphone screen with the share button and profile options highlighted in pink, blue, and white",
+   "url": "https://www.pinterest.com/pin/1087197166332874278/"
   },
   "1087337903784272397": {
    "categories": [
@@ -68739,14 +68753,28 @@
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/1094304409492680655/"
   },
+  "1094304409493105208": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1094304409493105208",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "Animated black search bar component morphing into an expanded input field with fluid liquid motion and a rotating loader icon.",
+   "url": "https://www.pinterest.com/pin/1094304409493105208/"
+  },
   "1094304409493143834": {
    "categories": [
-    "micro-interactions"
+    "micro-interactions",
+    "components"
    ],
    "collected": "2026-12-07",
    "id": "1094304409493143834",
    "queries": [
-    "micro interactions ui 2026"
+    "micro interactions ui 2026",
+    "button ui design 2026"
    ],
    "title": "Animated black and white filter chips that merge organically with liquid goo animations into a results count pill upon selection.",
    "url": "https://www.pinterest.com/pin/1094304409493143834/"
@@ -68786,7 +68814,8 @@
     "web app interface design 2026",
     "data visualization ui 2026",
     "e-learning dashboard ui 2026",
-    "chart ui design 2026"
+    "chart ui design 2026",
+    "button ui design 2026"
    ],
    "title": "A finance web app dashboard triggers an overlay menu with four quick action cards while blurring the background.",
    "url": "https://www.pinterest.com/pin/1094304409493460788/"
@@ -68914,12 +68943,14 @@
   },
   "1094304409494012241": {
    "categories": [
-    "micro-interactions"
+    "micro-interactions",
+    "components"
    ],
    "collected": "2026-12-17",
    "id": "1094304409494012241",
    "queries": [
-    "loading animation ui 2026"
+    "loading animation ui 2026",
+    "button ui design 2026"
    ],
    "title": "Animated dark squircle cards showing diverse loading states for an AI agent such as coding, reading, browsing, and summarizing.",
    "url": "https://www.pinterest.com/pin/1094304409494012241/"
@@ -105754,6 +105785,18 @@
    "title": "a computer screen with the words vamos on it",
    "url": "https://www.pinterest.com/pin/1107181889675169776/"
   },
+  "1107181889675588356": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1107181889675588356",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "a black background with the words explore more on it",
+   "url": "https://www.pinterest.com/pin/1107181889675588356/"
+  },
   "1107181889675710104": {
    "categories": [
     "ecommerce"
@@ -115189,6 +115232,18 @@
    ],
    "title": "an image of a web page with a woman's eye peeking out from behind a leaf",
    "url": "https://www.pinterest.com/pin/1110348483169258309/"
+  },
+  "1110348483169261788": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1110348483169261788",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "the buttons are glowing in different colors and shapes, with arrows pointing up to each other",
+   "url": "https://www.pinterest.com/pin/1110348483169261788/"
   },
   "1110348483169278917": {
    "categories": [
@@ -128846,6 +128901,18 @@
    ],
    "title": "two screens showing the user's options for an application",
    "url": "https://www.pinterest.com/pin/1114781714050478693/"
+  },
+  "1114781714050594830": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1114781714050594830",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "three black buttons with numbers on them",
+   "url": "https://www.pinterest.com/pin/1114781714050594830/"
   },
   "1114852082767691223": {
    "categories": [
@@ -154705,6 +154772,18 @@
    "title": "three smartphones with different icons on them, one showing what to do and the other showing",
    "url": "https://www.pinterest.com/pin/1127307350523151355/"
   },
+  "1127307350523152217": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1127307350523152217",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "an image of hello, with the word hello in black and green on it's side",
+   "url": "https://www.pinterest.com/pin/1127307350523152217/"
+  },
   "1127307350523162056": {
    "categories": [
     "mobile-app",
@@ -155462,7 +155541,8 @@
     "checkout ui design 2026",
     "web app interface design 2026",
     "social media app ui design 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "button ui design 2026"
    ],
    "title": "an iphone screen with the text wabi on it and two different screens showing what to do",
    "url": "https://www.pinterest.com/pin/1127588825511490210/"
@@ -162839,6 +162919,18 @@
    "title": "the food delivery app ui design is displayed on an iphone screen, and it's full",
    "url": "https://www.pinterest.com/pin/1129348044098022281/"
   },
+  "1129348044098064560": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1129348044098064560",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "the 7 website button designs that convert from one page to another info graphic design tips",
+   "url": "https://www.pinterest.com/pin/1129348044098064560/"
+  },
   "1129348044098065827": {
    "categories": [
     "forms-settings"
@@ -163503,6 +163595,18 @@
    ],
    "title": "three smartphones displaying the activity planner app",
    "url": "https://www.pinterest.com/pin/1129910994058805629/"
+  },
+  "1129910994058805654": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1129910994058805654",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "This contains an image of: Iridescent UI Buttons",
+   "url": "https://www.pinterest.com/pin/1129910994058805654/"
   },
   "1129910994058805693": {
    "categories": [
@@ -188516,6 +188620,18 @@
    "title": "three iphone screens with the same color scheme as well as different font styles and colors",
    "url": "https://www.pinterest.com/pin/1140888518119499793/"
   },
+  "1140888518131631665": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1140888518131631665",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "a black and green button with the words book a call",
+   "url": "https://www.pinterest.com/pin/1140888518131631665/"
+  },
   "1140888518133563195": {
    "categories": [
     "micro-interactions"
@@ -191977,6 +192093,18 @@
    "title": "the app icons are displayed in this purple background",
    "url": "https://www.pinterest.com/pin/1142577368009297429/"
   },
+  "1142577368009392681": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1142577368009392681",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "a black and white sign with the words book an into call on it's side",
+   "url": "https://www.pinterest.com/pin/1142577368009392681/"
+  },
   "1142577368009802078": {
    "categories": [
     "media-music"
@@ -191988,6 +192116,18 @@
    ],
    "title": "an app for music player with the title'meet me in the pale moonlight '",
    "url": "https://www.pinterest.com/pin/1142577368009802078/"
+  },
+  "1142577368009929305": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1142577368009929305",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "This contains an image of: UI Chips",
+   "url": "https://www.pinterest.com/pin/1142577368009929305/"
   },
   "1142577368010094555": {
    "categories": [
@@ -212133,6 +212273,18 @@
    "title": "the color scheme for cobalt is shown in blue, orange and grey colors with white lettering",
    "url": "https://www.pinterest.com/pin/1148980923721132055/"
   },
+  "1149051292435668058": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "1149051292435668058",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "a button that says schedule a call on the side of a dark background with an orange glow",
+   "url": "https://www.pinterest.com/pin/1149051292435668058/"
+  },
   "1149051292440622296": {
    "categories": [
     "landing-page",
@@ -213158,14 +213310,16 @@
    "categories": [
     "wearables",
     "micro-interactions",
-    "saas-web-app"
+    "saas-web-app",
+    "components"
    ],
    "collected": "2026-12-21",
    "id": "1150036454886308113",
    "queries": [
     "smart home app ui 2026",
     "micro interactions ui 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "button ui design 2026"
    ],
    "title": "More variants and details for the Voice library, free to use: 5 different looks, a tiny built-in emotion recognition model, processing state and hover effects. Par Jakub Antalik (@Jakubantalik). Source : https://x.com/ja",
    "url": "https://www.pinterest.com/pin/1150036454886308113/"
@@ -215466,7 +215620,8 @@
    "categories": [
     "forms-settings",
     "social",
-    "saas-web-app"
+    "saas-web-app",
+    "components"
    ],
    "collected": "2026-11-15",
    "id": "1152006779748051185",
@@ -215475,7 +215630,8 @@
     "colorful social media app ui design 2026",
     "form ui design 2026",
     "settings page ui design 2026",
-    "colorful saas web app ui 2026"
+    "colorful saas web app ui 2026",
+    "button ui design 2026"
    ],
    "title": "an iphone screen with the text create your first circle on it and smiley face emoticions",
    "url": "https://www.pinterest.com/pin/1152006779748051185/"
@@ -222964,6 +223120,18 @@
    ],
    "title": "an image of a poster with people on it",
    "url": "https://www.pinterest.com/pin/163888873935842809/"
+  },
+  "163888873935867954": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "163888873935867954",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "",
+   "url": "https://www.pinterest.com/pin/163888873935867954/"
   },
   "163959242681565068": {
    "categories": [
@@ -230533,12 +230701,14 @@
   },
   "219691288069409046": {
    "categories": [
-    "forms-settings"
+    "forms-settings",
+    "components"
    ],
    "collected": "2026-12-21",
    "id": "219691288069409046",
    "queries": [
-    "settings page ui design 2026"
+    "settings page ui design 2026",
+    "button ui design 2026"
    ],
    "title": "a bunch of buttons that are on the side of a white board with blue text",
    "url": "https://www.pinterest.com/pin/219691288069409046/"
@@ -286700,7 +286870,8 @@
     "data-viz",
     "bento-grid",
     "productivity",
-    "forms-settings"
+    "forms-settings",
+    "components"
    ],
    "collected": "2026-12-02",
    "id": "331436853852933520",
@@ -286709,7 +286880,8 @@
     "bento grid ui design 2026",
     "calendar app ui design 2026",
     "data visualization ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "button ui design 2026"
    ],
    "title": "the numbers are arranged in rows to make it look like they have flowers on them",
    "url": "https://www.pinterest.com/pin/331436853852933520/"
@@ -330052,6 +330224,18 @@
    "title": "the baby tracker app is displayed on an iphone screen, with pink and blue colors",
    "url": "https://www.pinterest.com/pin/4599441969586556544/"
   },
+  "4599512297064365184": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "4599512297064365184",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "the glass morphiin chat widget is designed to look like it has many buttons",
+   "url": "https://www.pinterest.com/pin/4599512297064365184/"
+  },
   "4599512307334271616": {
    "categories": [
     "wearables"
@@ -368970,7 +369154,8 @@
     "colorful ui components design system 2026",
     "colorful ai chat app ui 2026",
     "settings page ui design 2026",
-    "brutalist web design 2026"
+    "brutalist web design 2026",
+    "button ui design 2026"
    ],
    "title": "an image of dashboards on a computer screen with buttons and other items in the background",
    "url": "https://www.pinterest.com/pin/571886852703614296/"
@@ -376633,12 +376818,14 @@
   },
   "594756694591381230": {
    "categories": [
-    "navigation"
+    "navigation",
+    "components"
    ],
    "collected": "2026-12-12",
    "id": "594756694591381230",
    "queries": [
-    "sidebar navigation ui 2026"
+    "sidebar navigation ui 2026",
+    "button ui design 2026"
    ],
    "title": "a blue remote control with buttons on it",
    "url": "https://www.pinterest.com/pin/594756694591381230/"
@@ -379504,14 +379691,16 @@
   },
   "603552787610439651": {
    "categories": [
-    "navigation"
+    "navigation",
+    "components"
    ],
    "collected": "2026-12-07",
    "id": "603552787610439651",
    "queries": [
     "website navigation menu design 2026",
     "sidebar navigation ui 2026",
-    "colorful tab bar navigation ui 2026"
+    "colorful tab bar navigation ui 2026",
+    "button ui design 2026"
    ],
    "title": "A dark glass sidebar that expands from a slim rail, decodes its labels, moves the active highlight on a spring and lights up under the cursor. Submenu, ⌘K search and profile menu included. Free code for Tilda, Framer, We",
    "url": "https://www.pinterest.com/pin/603552787610439651/"
@@ -379557,14 +379746,16 @@
   "603552787610439683": {
    "categories": [
     "data-viz",
-    "wearables"
+    "wearables",
+    "components"
    ],
    "collected": "2026-12-11",
    "id": "603552787610439683",
    "queries": [
     "data visualization ui 2026",
     "smartwatch ui design 2026",
-    "chart ui design 2026"
+    "chart ui design 2026",
+    "button ui design 2026"
    ],
    "title": "Steps on flip discs, sleep made of falling grains, a live heart-rate scope, a real focus timer, weather with morphing digits and a training streak. Each one works on its own. Free code.",
    "url": "https://www.pinterest.com/pin/603552787610439683/"
@@ -386544,6 +386735,18 @@
    ],
    "title": "an image of a web page with different items on the front and back pages, including buttons",
    "url": "https://www.pinterest.com/pin/621004236167105355/"
+  },
+  "621215342398278685": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "621215342398278685",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "a black button with the word button on it's left side and white background",
+   "url": "https://www.pinterest.com/pin/621215342398278685/"
   },
   "621285711140688379": {
    "categories": [
@@ -438119,6 +438322,18 @@
    "title": "the app is showing an image of a raccoon with red eyes and text that reads, see results watch your progress and celebrate every win",
    "url": "https://www.pinterest.com/pin/770397080056076946/"
   },
+  "77053843620271421": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "77053843620271421",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "two black and white buttons with the words pricing written on them",
+   "url": "https://www.pinterest.com/pin/77053843620271421/"
+  },
   "770678555021160394": {
    "categories": [
     "glassmorphism",
@@ -462104,6 +462319,18 @@
    ],
    "title": "This contains an image of: Medicalka - Healthcare App UI Design",
    "url": "https://www.pinterest.com/pin/844847211403487039/"
+  },
+  "844847211404242199": {
+   "categories": [
+    "components"
+   ],
+   "collected": "2026-12-22",
+   "id": "844847211404242199",
+   "queries": [
+    "button ui design 2026"
+   ],
+   "title": "two buttons with different icons on them",
+   "url": "https://www.pinterest.com/pin/844847211404242199/"
   },
   "845058317631376231": {
    "categories": [
@@ -504829,12 +505056,14 @@
   },
   "930204498056029983": {
    "categories": [
-    "forms-settings"
+    "forms-settings",
+    "components"
    ],
    "collected": "2026-12-09",
    "id": "930204498056029983",
    "queries": [
-    "settings page ui design 2026"
+    "settings page ui design 2026",
+    "button ui design 2026"
    ],
    "title": "A light rounded card titled Connected tools and services listing OpenAI, Stripe, Notion, Twilio and Shopify with round icons, short descriptions, and on or off toggle switches.",
    "url": "https://www.pinterest.com/pin/930204498056029983/"
