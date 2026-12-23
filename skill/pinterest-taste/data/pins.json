@@ -14166,13 +14166,15 @@
   "1031746595903997251": {
    "categories": [
     "onboarding-auth",
-    "travel-booking"
+    "travel-booking",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "1031746595903997251",
    "queries": [
     "onboarding screens ui 2026",
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "checkout ui design 2026"
    ],
    "title": "an iphone screen showing the location and information for nail salons",
    "url": "https://www.pinterest.com/pin/1031746595903997251/"
@@ -56231,12 +56233,14 @@
   },
   "1089308228659364847": {
    "categories": [
-    "travel-booking"
+    "travel-booking",
+    "forms-settings"
    ],
    "collected": "2026-11-25",
    "id": "1089308228659364847",
    "queries": [
-    "booking app ui 2026"
+    "booking app ui 2026",
+    "checkout ui design 2026"
    ],
    "title": "an iphone screen with a qr code on it",
    "url": "https://www.pinterest.com/pin/1089308228659364847/"
@@ -69481,6 +69485,18 @@
    "title": "A horizontal carousel of colorful, toy-like smartphone widgets cycling against a blue sky background.",
    "url": "https://www.pinterest.com/pin/1094304409493172558/"
   },
+  "1094304409493451971": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "1094304409493451971",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "",
+   "url": "https://www.pinterest.com/pin/1094304409493451971/"
+  },
   "1094304409493460788": {
    "categories": [
     "dashboard",
@@ -69490,7 +69506,8 @@
     "saas-web-app",
     "data-viz",
     "education",
-    "ai-chat"
+    "ai-chat",
+    "forms-settings"
    ],
    "collected": "2026-12-13",
    "id": "1094304409493460788",
@@ -69506,7 +69523,8 @@
     "e-learning dashboard ui 2026",
     "chart ui design 2026",
     "button ui design 2026",
-    "ai saas dashboard ui 2026"
+    "ai saas dashboard ui 2026",
+    "checkout ui design 2026"
    ],
    "title": "A finance web app dashboard triggers an overlay menu with four quick action cards while blurring the background.",
    "url": "https://www.pinterest.com/pin/1094304409493460788/"
@@ -152399,7 +152417,8 @@
    "collected": "2026-12-14",
    "id": "1126462925582844541",
    "queries": [
-    "form ui design 2026"
+    "form ui design 2026",
+    "checkout ui design 2026"
    ],
    "title": "the product page for an email form",
    "url": "https://www.pinterest.com/pin/1126462925582844541/"
@@ -205874,6 +205893,18 @@
    "title": "This contains an image of: Modern Fashion App UI 2026 | Casual Hoodies & Dresses Shopping | CIPHERSLAB",
    "url": "https://www.pinterest.com/pin/1146377280187300640/"
   },
+  "1146377280187367380": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "1146377280187367380",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "two screens showing the different styles of shoes for men and women, one with an image of",
+   "url": "https://www.pinterest.com/pin/1146377280187367380/"
+  },
   "1146377280187635523": {
    "categories": [
     "food-delivery"
@@ -233851,6 +233882,18 @@
    "title": "the checkout page is shown in black and white",
    "url": "https://www.pinterest.com/pin/220957925465397449/"
   },
+  "220957925465404361": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "220957925465404361",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "the screenshot shows an image of a payment card and a phone screen with text that reads,'shopping cart '",
+   "url": "https://www.pinterest.com/pin/220957925465404361/"
+  },
   "220957925465412929": {
    "categories": [
     "forms-settings"
@@ -234153,6 +234196,18 @@
    ],
    "title": "the pricing page for an apple product",
    "url": "https://www.pinterest.com/pin/220957925465680428/"
+  },
+  "220957925465685182": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "220957925465685182",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "a screenshot of the user's profile on an iphone, with one person wearing a hat",
+   "url": "https://www.pinterest.com/pin/220957925465685182/"
   },
   "22095854408487089": {
    "categories": [
@@ -240843,6 +240898,18 @@
    "title": "the dashboard shows that there are many things to see on this page, including numbers and graphs",
    "url": "https://www.pinterest.com/pin/231513237091846254/"
   },
+  "231513237091846933": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "231513237091846933",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "an image of a mobile phone screen with the time and date on it, as well as numbers",
+   "url": "https://www.pinterest.com/pin/231513237091846933/"
+  },
   "232076187049039551": {
    "categories": [
     "mobile-app"
@@ -242891,6 +242958,18 @@
    ],
    "title": "three iphone screens showing the same user's settings",
    "url": "https://www.pinterest.com/pin/236439049185657851/"
+  },
+  "236439049185756703": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "236439049185756703",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "two screens showing the user's accounts and their price list for an item",
+   "url": "https://www.pinterest.com/pin/236439049185756703/"
   },
   "236439049185761923": {
    "categories": [
@@ -255133,6 +255212,18 @@
    ],
    "title": "some type of font and numbers that are in different colors, sizes, and shapes",
    "url": "https://www.pinterest.com/pin/253468285275181954/"
+  },
+  "253468285275207084": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "253468285275207084",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "the screenshot shows how to set up an invoicer for your business",
+   "url": "https://www.pinterest.com/pin/253468285275207084/"
   },
   "253468285275232903": {
    "categories": [
@@ -350405,7 +350496,8 @@
   "469500329926428040": {
    "categories": [
     "fintech",
-    "mobile-app"
+    "mobile-app",
+    "forms-settings"
    ],
    "collected": "2026-12-09",
    "id": "469500329926428040",
@@ -350413,7 +350505,8 @@
     "banking app ui design 2026",
     "ios app ui 2026",
     "fintech app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "checkout ui design 2026"
    ],
    "title": "An upright phone held from below against a white background, showing Auri account balance, quick actions and recent transactions.",
    "url": "https://www.pinterest.com/pin/469500329926428040/"
@@ -379099,7 +379192,8 @@
   "588986457591318050": {
    "categories": [
     "components",
-    "empty-states"
+    "empty-states",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "588986457591318050",
@@ -379107,7 +379201,8 @@
     "button ui design 2026",
     "colorful empty state ui design 2026",
     "empty state ui design 2026",
-    "ui card design 2026"
+    "ui card design 2026",
+    "checkout ui design 2026"
    ],
    "title": "an iphone screen with the text upgrade to pro on it and underlined escalation rules",
    "url": "https://www.pinterest.com/pin/588986457591318050/"
@@ -384516,14 +384611,16 @@
   "604045368817034830": {
    "categories": [
     "fintech",
-    "crypto-web3"
+    "crypto-web3",
+    "forms-settings"
    ],
    "collected": "2026-11-14",
    "id": "604045368817034830",
    "queries": [
     "banking app ui design",
     "banking app ui design 2026",
-    "crypto wallet app ui 2026"
+    "crypto wallet app ui 2026",
+    "checkout ui design 2026"
    ],
    "title": "an iphone screen showing the balance and credit card on it's display, with other items displayed",
    "url": "https://www.pinterest.com/pin/604045368817034830/"
@@ -436593,6 +436690,18 @@
    "title": "I designed the home screen for Roamly, a travel app that's all about seamless trip planning ✈️ Made to make exploring feel easy. #UIUX #UIDesign #ProductDesign #mobileuiux",
    "url": "https://www.pinterest.com/pin/750060512981112985/"
   },
+  "750060512986606633": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "750060512986606633",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "an iphone screen with various credit cards and numbers on the front, including $ 1, 600",
+   "url": "https://www.pinterest.com/pin/750060512986606633/"
+  },
   "750201250473893057": {
    "categories": [
     "color-palettes",
@@ -453470,13 +453579,15 @@
   },
   "801640802466084148": {
    "categories": [
-    "pricing"
+    "pricing",
+    "forms-settings"
    ],
    "collected": "2026-11-15",
    "id": "801640802466084148",
    "queries": [
     "pricing page ui design 2026",
-    "colorful pricing page ui design 2026"
+    "colorful pricing page ui design 2026",
+    "checkout ui design 2026"
    ],
    "title": "pricing cards with price tags for different items",
    "url": "https://www.pinterest.com/pin/801640802466084148/"
@@ -453522,6 +453633,18 @@
    ],
    "title": "the music library app on an iphone with text that reads, my own music library something fresh every morning",
    "url": "https://www.pinterest.com/pin/801992646192110196/"
+  },
+  "802063014937231053": {
+   "categories": [
+    "forms-settings"
+   ],
+   "collected": "2026-12-23",
+   "id": "802063014937231053",
+   "queries": [
+    "checkout ui design 2026"
+   ],
+   "title": "an image of a man standing in front of clothing on the storefront page, with his hands in his pockets",
+   "url": "https://www.pinterest.com/pin/802063014937231053/"
   },
   "802063014941769432": {
    "categories": [
