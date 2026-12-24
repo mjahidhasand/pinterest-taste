@@ -703,12 +703,14 @@
   },
   "1001347298394638885": {
    "categories": [
-    "components"
+    "components",
+    "micro-interactions"
    ],
    "collected": "2026-12-16",
    "id": "1001347298394638885",
    "queries": [
-    "button ui design 2026"
+    "button ui design 2026",
+    "loading animation ui 2026"
    ],
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/1001347298394638885/"
@@ -90096,7 +90098,8 @@
     "web app interface design 2026",
     "landing page design 2026",
     "portfolio website design 2026",
-    "personal website design 2026"
+    "personal website design 2026",
+    "loading animation ui 2026"
    ],
    "title": "the website is designed to look like it has two hands reaching for each other",
    "url": "https://www.pinterest.com/pin/1100426490234268023/"
@@ -98786,6 +98789,18 @@
    "title": "six mobile phone screens with cartoon characters on them, all showing different messages and numbers",
    "url": "https://www.pinterest.com/pin/1102748658803037478/"
   },
+  "1102748658803141504": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "1102748658803141504",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "99%. The last 1% is the job. Motion graphics and motion design by 26Studio, a studio for logo animation, launch films and animated ads.",
+   "url": "https://www.pinterest.com/pin/1102748658803141504/"
+  },
   "1102748658803238877": {
    "categories": [
     "crypto-web3",
@@ -104131,6 +104146,18 @@
    ],
    "title": "a person sitting in front of a computer monitor with the screen showing data on it",
    "url": "https://www.pinterest.com/pin/1105352302335249945/"
+  },
+  "1105352302336776150": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "1105352302336776150",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "a black background with red and grey lines on the left side, leading up to the right",
+   "url": "https://www.pinterest.com/pin/1105352302336776150/"
   },
   "1105422671038281499": {
    "categories": [
@@ -119381,6 +119408,18 @@
    ],
    "title": "an iphone with the message nothing to see here",
    "url": "https://www.pinterest.com/pin/1110770695661274764/"
+  },
+  "1110770695661441108": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "1110770695661441108",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "an iphone with the text one more thing on it",
+   "url": "https://www.pinterest.com/pin/1110770695661441108/"
   },
   "1110770695662107328": {
    "categories": [
@@ -167365,7 +167404,8 @@
     "restaurant app ui 2026",
     "button ui design 2026",
     "settings page ui design 2026",
-    "micro interactions ui 2026"
+    "micro interactions ui 2026",
+    "loading animation ui 2026"
    ],
    "title": "three different types of buttons on a white surface with an arrow pointing to the left",
    "url": "https://www.pinterest.com/pin/1130262837776161498/"
@@ -179792,6 +179832,18 @@
    ],
    "title": "an open laptop computer with the words good glyphs on it's screen",
    "url": "https://www.pinterest.com/pin/1133570168731217222/"
+  },
+  "1133570168741943824": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "1133570168741943824",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "a blurry photo of the word trova in black on a white square frame",
+   "url": "https://www.pinterest.com/pin/1133570168741943824/"
   },
   "1133640537474578340": {
    "categories": [
@@ -303610,6 +303662,18 @@
    "title": "an image of a website dashboard with many different things on the screen, including numbers and symbols",
    "url": "https://www.pinterest.com/pin/35536284550596028/"
   },
+  "355432595568723318": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "355432595568723318",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "the logo for google's new search engine, which is designed to look like an abstract",
+   "url": "https://www.pinterest.com/pin/355432595568723318/"
+  },
   "355573333099439965": {
    "categories": [
     "navigation"
@@ -317363,6 +317427,18 @@
    ],
    "title": "two different types of web pages with the words novel reading and related to each other",
    "url": "https://www.pinterest.com/pin/415316396907378930/"
+  },
+  "415386765636391835": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "415386765636391835",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "the numbers are green and white in this dark room with only one light on it",
+   "url": "https://www.pinterest.com/pin/415386765636391835/"
   },
   "415386765638087403": {
    "categories": [
@@ -383772,6 +383848,18 @@
    "title": "an iphone screen showing the system's colors and font options for each color scheme",
    "url": "https://www.pinterest.com/pin/589408670020521678/"
   },
+  "589479038696301347": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "589479038696301347",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "a close up of a cell phone with a green button",
+   "url": "https://www.pinterest.com/pin/589479038696301347/"
+  },
   "589479038754667545": {
    "categories": [
     "components"
@@ -388960,14 +389048,16 @@
    "categories": [
     "data-viz",
     "media-music",
-    "navigation"
+    "navigation",
+    "micro-interactions"
    ],
    "collected": "2026-12-24",
    "id": "604045368818569690",
    "queries": [
     "chart ui design 2026",
     "streaming app ui 2026",
-    "sidebar navigation ui 2026"
+    "sidebar navigation ui 2026",
+    "loading animation ui 2026"
    ],
    "title": "three different colored screens are shown on the same screen as one shows an image of a dog",
    "url": "https://www.pinterest.com/pin/604045368818569690/"
@@ -429998,7 +430088,8 @@
    "collected": "2026-12-24",
    "id": "715298353367004271",
    "queries": [
-    "micro interactions ui 2026"
+    "micro interactions ui 2026",
+    "loading animation ui 2026"
    ],
    "title": "a black and white poster with different types of buttons",
    "url": "https://www.pinterest.com/pin/715298353367004271/"
@@ -432572,6 +432663,18 @@
    ],
    "title": "an iphone with the date and time displayed on it's screen next to a planet",
    "url": "https://www.pinterest.com/pin/723250021452759146/"
+  },
+  "723531496413546607": {
+   "categories": [
+    "micro-interactions"
+   ],
+   "collected": "2026-12-24",
+   "id": "723531496413546607",
+   "queries": [
+    "loading animation ui 2026"
+   ],
+   "title": "three white dots on a purple background",
+   "url": "https://www.pinterest.com/pin/723531496413546607/"
   },
   "723742602666212129": {
    "categories": [
