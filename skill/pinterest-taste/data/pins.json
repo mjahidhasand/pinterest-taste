@@ -4204,6 +4204,18 @@
    "title": "an image of a magazine cover with the title neue haas grotesk",
    "url": "https://www.pinterest.com/pin/1012676666233350978/"
   },
+  "1012817403703637004": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "1012817403703637004",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "a blue and yellow background with an abstract star design in the center, as well as text that reads color gradient",
+   "url": "https://www.pinterest.com/pin/1012817403703637004/"
+  },
   "1012817403714796385": {
    "categories": [
     "crypto-web3"
@@ -5807,7 +5819,8 @@
     "forms-settings",
     "components",
     "navigation",
-    "micro-interactions"
+    "micro-interactions",
+    "color-palettes"
    ],
    "collected": "2026-12-08",
    "id": "1015421047260973424",
@@ -5817,7 +5830,8 @@
     "colorful settings page ui design 2026",
     "button ui design 2026",
     "colorful tab bar navigation ui 2026",
-    "colorful micro interactions ui 2026"
+    "colorful micro interactions ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with the text explore feed above it and icons below that reads explore feed",
    "url": "https://www.pinterest.com/pin/1015421047260973424/"
@@ -8236,14 +8250,16 @@
    "categories": [
     "landing-page",
     "glassmorphism",
-    "forms-settings"
+    "forms-settings",
+    "color-palettes"
    ],
    "collected": "2026-11-15",
    "id": "1020628334323860869",
    "queries": [
     "colorful landing page design 2026",
     "colorful glassmorphism ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "the website design for lumen",
    "url": "https://www.pinterest.com/pin/1020628334323860869/"
@@ -58224,7 +58240,8 @@
     "forms-settings",
     "components",
     "onboarding-auth",
-    "glassmorphism"
+    "glassmorphism",
+    "color-palettes"
    ],
    "collected": "2026-12-24",
    "id": "1089308228662025355",
@@ -58237,7 +58254,8 @@
     "ui card design 2026",
     "ui animation 2026",
     "onboarding screens ui 2026",
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "the screenshot shows how to set up an app on your iphone or ipad with good money",
    "url": "https://www.pinterest.com/pin/1089308228662025355/"
@@ -68443,6 +68461,18 @@
    "title": "the roadmap for android is shown in this diagram",
    "url": "https://www.pinterest.com/pin/1092826665863045412/"
   },
+  "1092826665863045420": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "1092826665863045420",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "an image of some colorful squares on a black background with the words, editable gradients for u",
+   "url": "https://www.pinterest.com/pin/1092826665863045420/"
+  },
   "1092826665863045426": {
    "categories": [
     "real-estate",
@@ -71523,7 +71553,8 @@
   "1094304409494522246": {
    "categories": [
     "data-viz",
-    "glassmorphism"
+    "glassmorphism",
+    "color-palettes"
    ],
    "collected": "2026-12-20",
    "id": "1094304409494522246",
@@ -71531,7 +71562,8 @@
     "colorful data visualization ui 2026",
     "colorful glassmorphism ui 2026",
     "data visualization ui 2026",
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "Set of translucent glassmorphism stat widgets and graph cards for hydration tracking with colorful gradient fills.",
    "url": "https://www.pinterest.com/pin/1094304409494522246/"
@@ -74054,13 +74086,15 @@
   "1094726622071805825": {
    "categories": [
     "social",
-    "mobile-app"
+    "mobile-app",
+    "color-palettes"
    ],
    "collected": "2026-12-25",
    "id": "1094726622071805825",
    "queries": [
     "chat messaging app ui 2026",
-    "colorful mobile app ui design 2026"
+    "colorful mobile app ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "three mobile screens showing different colors and shapes for the user's phone screen, with text that reads moshiot alu kit",
    "url": "https://www.pinterest.com/pin/1094726622071805825/"
@@ -88875,13 +88909,15 @@
   "1098878377865173749": {
    "categories": [
     "empty-states",
-    "glassmorphism"
+    "glassmorphism",
+    "color-palettes"
    ],
    "collected": "2026-12-21",
    "id": "1098878377865173749",
    "queries": [
     "colorful empty state ui design 2026",
-    "colorful glassmorphism ui 2026"
+    "colorful glassmorphism ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with the text what's happening? on it, and a photo of",
    "url": "https://www.pinterest.com/pin/1098878377865173749/"
@@ -100553,12 +100589,14 @@
   },
   "1102748658803740725": {
    "categories": [
-    "dark-mode"
+    "dark-mode",
+    "color-palettes"
    ],
    "collected": "2026-12-13",
    "id": "1102748658803740725",
    "queries": [
-    "colorful dark mode ui 2026"
+    "colorful dark mode ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "the website design for shoppes",
    "url": "https://www.pinterest.com/pin/1102748658803740725/"
@@ -119959,14 +119997,16 @@
    "categories": [
     "illustration-3d",
     "forms-settings",
-    "glassmorphism"
+    "glassmorphism",
+    "color-palettes"
    ],
    "collected": "2026-12-22",
    "id": "1110348483170200126",
    "queries": [
     "3d website design 2026",
     "colorful settings page ui design 2026",
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an image of a website page with eggs in the foreground and on the background",
    "url": "https://www.pinterest.com/pin/1110348483170200126/"
@@ -141897,12 +141937,14 @@
   },
   "1116470563920513214": {
    "categories": [
-    "neubrutalism"
+    "neubrutalism",
+    "color-palettes"
    ],
    "collected": "2026-12-20",
    "id": "1116470563920513214",
    "queries": [
-    "neubrutalism ui design 2026"
+    "neubrutalism ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "the cover of webtolly's latest website, featuring an image of various objects",
    "url": "https://www.pinterest.com/pin/1116470563920513214/"
@@ -148839,7 +148881,8 @@
     "saas-web-app",
     "glassmorphism",
     "components",
-    "dashboard"
+    "dashboard",
+    "color-palettes"
    ],
    "collected": "2026-12-20",
    "id": "1121959326108698492",
@@ -148848,7 +148891,8 @@
     "colorful glassmorphism ui 2026",
     "button ui design 2026",
     "glassmorphism ui 2026",
-    "colorful dashboard ui design 2026"
+    "colorful dashboard ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with several people's faces on it and the text smart project above them",
    "url": "https://www.pinterest.com/pin/1121959326108698492/"
@@ -153349,7 +153393,8 @@
     "button ui design 2026",
     "bento grid ui design 2026",
     "smart home app ui 2026",
-    "ui animation 2026"
+    "ui animation 2026",
+    "gradient ui design 2026"
    ],
    "title": "Dark iPhone interface for the Mavn fitness app featuring a Friends activity section with colorful profile avatars and status updates showing users walking, running and online. Below, a For You section displays personaliz",
    "url": "https://www.pinterest.com/pin/1124985181976756206/"
@@ -161603,7 +161648,8 @@
     "saas-web-app",
     "social",
     "real-estate",
-    "ecommerce"
+    "ecommerce",
+    "color-palettes"
    ],
    "collected": "2026-11-29",
    "id": "1127588825511490210",
@@ -161623,7 +161669,8 @@
     "button ui design 2026",
     "form ui design 2026",
     "real estate app ui 2026",
-    "ecommerce app ui 2026"
+    "ecommerce app ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with the text wabi on it and two different screens showing what to do",
    "url": "https://www.pinterest.com/pin/1127588825511490210/"
@@ -185229,7 +185276,8 @@
     "micro-interactions",
     "data-viz",
     "glassmorphism",
-    "media-music"
+    "media-music",
+    "color-palettes"
    ],
    "collected": "2026-12-25",
    "id": "1135540493585028899",
@@ -185240,7 +185288,8 @@
     "ui animation 2026",
     "data visualization ui 2026",
     "glassmorphism ui 2026",
-    "music app ui design 2026"
+    "music app ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "More variants and details for the Voice library, free to use: 5 different looks, a tiny built-in emotion recognition model, processing state and hover effects. Par Jakub Antalik (@Jakubantalik). Source : https://x.com/ja",
    "url": "https://www.pinterest.com/pin/1135540493585028899/"
@@ -205513,7 +205562,8 @@
     "mobile-app",
     "illustration-3d",
     "forms-settings",
-    "glassmorphism"
+    "glassmorphism",
+    "color-palettes"
    ],
    "collected": "2026-12-20",
    "id": "1144125480386467266",
@@ -205525,7 +205575,8 @@
     "colorful 3d illustration ui app 2026",
     "colorful mobile app ui design 2026",
     "colorful settings page ui design 2026",
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with icons on it and the text, focus create elevate",
    "url": "https://www.pinterest.com/pin/1144125480386467266/"
@@ -229762,6 +229813,18 @@
    ],
    "title": "the color palette for an iphone",
    "url": "https://www.pinterest.com/pin/140315344637769474/"
+  },
+  "140315344637769495": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "140315344637769495",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "three iphone screens with the text good afternoon marina on one screen and another in the other",
+   "url": "https://www.pinterest.com/pin/140315344637769495/"
   },
   "140315344637769506": {
    "categories": [
@@ -292303,6 +292366,18 @@
    "title": "two pictures with different objects on them and one has a pair of binoculars in it",
    "url": "https://www.pinterest.com/pin/28569778881253809/"
   },
+  "28569778881253856": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "28569778881253856",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "",
+   "url": "https://www.pinterest.com/pin/28569778881253856/"
+  },
   "285837907589606566": {
    "categories": [
     "portfolio"
@@ -293822,6 +293897,18 @@
    ],
    "title": "two iphone screens showing the same product on different devices, one with an image of a woman",
    "url": "https://www.pinterest.com/pin/28991991346996201/"
+  },
+  "290130401020532220": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "290130401020532220",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "Sui: the signal, not the noise. Designed by @holographik.co Holographik, the new Sui digital experience gives the Layer 1 blockchain a clearer, more ownable presence in a category often defined by visual excess. Rather t",
+   "url": "https://www.pinterest.com/pin/290130401020532220/"
   },
   "290130401020740620": {
    "categories": [
@@ -315975,6 +316062,18 @@
    "title": "three iphone screens showing different workouts on the screen, one with an exercise tracker",
    "url": "https://www.pinterest.com/pin/374080312814796342/"
   },
+  "374080312823835607": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "374080312823835607",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "This contains an image of:",
+   "url": "https://www.pinterest.com/pin/374080312823835607/"
+  },
   "374221050317527426": {
    "categories": [
     "productivity"
@@ -318317,6 +318416,18 @@
    "title": "an iphone screen showing the different types of advertisements on it's display panel, and what they mean to be",
    "url": "https://www.pinterest.com/pin/381539399694899133/"
   },
+  "381539399697653302": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "381539399697653302",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "an iphone with the text more than just review on it",
+   "url": "https://www.pinterest.com/pin/381539399697653302/"
+  },
   "381539399713668093": {
    "categories": [
     "data-viz"
@@ -320164,7 +320275,8 @@
    "categories": [
     "navigation",
     "typography",
-    "landing-page"
+    "landing-page",
+    "color-palettes"
    ],
    "collected": "2026-11-14",
    "id": "387661480449099171",
@@ -320172,7 +320284,8 @@
     "colorful tab bar navigation ui 2026",
     "font pairing ui 2026",
     "colorful landing page design 2026",
-    "sidebar navigation ui 2026"
+    "sidebar navigation ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an image of a website page with blurry colors",
    "url": "https://www.pinterest.com/pin/387661480449099171/"
@@ -323534,6 +323647,18 @@
    ],
    "title": "a purple box with the words, oh not there are no active projects let's create a new one",
    "url": "https://www.pinterest.com/pin/406238828885206289/"
+  },
+  "406379566397219143": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "406379566397219143",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "four different types of buttons on a light blue background with an orange and pink hue",
+   "url": "https://www.pinterest.com/pin/406379566397219143/"
   },
   "406379566397416894": {
    "categories": [
@@ -333219,7 +333344,8 @@
     "bento-grid",
     "productivity",
     "components",
-    "forms-settings"
+    "forms-settings",
+    "color-palettes"
    ],
    "collected": "2026-11-15",
    "id": "446419381836040778",
@@ -333254,7 +333380,8 @@
     "travel app ui design 2026",
     "colorful fintech app ui 2026",
     "fintech app ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "an advertisement for the mobile phone company, which has been launched in russian and english",
    "url": "https://www.pinterest.com/pin/446419381836040778/"
@@ -348146,6 +348273,18 @@
    "title": "an image of a website page with people smiling and pointing to the side, on top of",
    "url": "https://www.pinterest.com/pin/4600990049701534592/"
   },
+  "4600990058160125248": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "4600990058160125248",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "an image of the back side of a brochure with text that reads transsulcent ui",
+   "url": "https://www.pinterest.com/pin/4600990058160125248/"
+  },
   "4600990066881403776": {
    "categories": [
     "education"
@@ -361230,7 +361369,8 @@
     "colorful ui color palette 2026",
     "ui color palette 2026",
     "fintech app ui 2026",
-    "colorful fintech app ui 2026"
+    "colorful fintech app ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "Healthcare desktop app design showing lab results interface, clean UI layout, record upload cards and status widgets focused on medical dashboard design, healthcare SaaS UX and diagnostics app usability",
    "url": "https://www.pinterest.com/pin/462604192999303412/"
@@ -397159,6 +397299,18 @@
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/601371356536263002/"
   },
+  "601371356542323671": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "601371356542323671",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "you like this gradient blend? Let me know in the comment section. . . #appuidesign #appui #figma",
+   "url": "https://www.pinterest.com/pin/601371356542323671/"
+  },
   "601441725279890868": {
    "categories": [
     "travel-booking"
@@ -398504,7 +398656,8 @@
     "ai-chat",
     "forms-settings",
     "components",
-    "mobile-app"
+    "mobile-app",
+    "color-palettes"
    ],
    "collected": "2026-12-24",
    "id": "604045368818569690",
@@ -398522,7 +398675,8 @@
     "android app ui design 2026",
     "colorful mobile app ui design 2026",
     "colorful settings page ui design 2026",
-    "colorful ai chat app ui 2026"
+    "colorful ai chat app ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "three different colored screens are shown on the same screen as one shows an image of a dog",
    "url": "https://www.pinterest.com/pin/604045368818569690/"
@@ -446254,7 +446408,8 @@
     "colorful bento grid ui design 2026",
     "bento grid ui design 2026",
     "colorful ui color palette 2026",
-    "colorful saas web app ui 2026"
+    "colorful saas web app ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "This contains an image of:",
    "url": "https://www.pinterest.com/pin/734297914286393985/"
@@ -502366,6 +502521,18 @@
    "title": "Real estate website design for a Bali property developer, featuring modern UX/UI design, a mobile website mockup, luxury villa imagery, tropical Bali visuals, clean typography, and a minimal editorial web design.",
    "url": "https://www.pinterest.com/pin/887068457875196724/"
   },
+  "887209195385733807": {
+   "categories": [
+    "color-palettes"
+   ],
+   "collected": "2026-12-26",
+   "id": "887209195385733807",
+   "queries": [
+    "gradient ui design 2026"
+   ],
+   "title": "the aurora violet website design is displayed on a dark background with pink and blue waves",
+   "url": "https://www.pinterest.com/pin/887209195385733807/"
+  },
   "887279564082761250": {
    "categories": [
     "health-fitness"
@@ -511446,7 +511613,8 @@
     "social",
     "forms-settings",
     "fintech",
-    "health-fitness"
+    "health-fitness",
+    "color-palettes"
    ],
    "collected": "2026-12-20",
    "id": "89649848825638843",
@@ -511468,7 +511636,8 @@
     "colorful micro interactions ui 2026",
     "colorful fintech app ui 2026",
     "ai chat app ui 2026",
-    "meditation app ui 2026"
+    "meditation app ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with the text, choose how you're feeling right now neutral",
    "url": "https://www.pinterest.com/pin/89649848825638843/"
@@ -514893,7 +515062,8 @@
     "glassmorphism",
     "health-fitness",
     "fintech",
-    "mobile-app"
+    "mobile-app",
+    "color-palettes"
    ],
    "collected": "2026-12-20",
    "id": "901001469223702856",
@@ -514906,7 +515076,8 @@
     "colorful glassmorphism ui 2026",
     "colorful fitness app ui design 2026",
     "colorful fintech app ui 2026",
-    "colorful mobile app ui design 2026"
+    "colorful mobile app ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "Creative design inspiration featuring modern visual concepts, unique aesthetics and thoughtfully crafted digital experiences.",
    "url": "https://www.pinterest.com/pin/901001469223702856/"
@@ -515588,7 +515759,8 @@
     "social",
     "empty-states",
     "landing-page",
-    "fintech"
+    "fintech",
+    "color-palettes"
    ],
    "collected": "2026-11-14",
    "id": "902197737894893861",
@@ -515628,7 +515800,8 @@
     "ui components design system 2026",
     "colorful landing page design 2026",
     "colorful fintech app ui 2026",
-    "micro interactions ui 2026"
+    "micro interactions ui 2026",
+    "gradient ui design 2026"
    ],
    "title": "an iphone screen with icons and texting on the bottom right corner, along with two people's avatars",
    "url": "https://www.pinterest.com/pin/902197737894893861/"
@@ -519391,7 +519564,8 @@
     "saas landing page 2026",
     "ui color palette 2026",
     "ui components design system 2026",
-    "pricing page ui design 2026"
+    "pricing page ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "an image of a computer screen with the words taste the first flush on it",
    "url": "https://www.pinterest.com/pin/911204937135175921/"
@@ -531698,14 +531872,16 @@
   "936889528754801286": {
    "categories": [
     "forms-settings",
-    "neubrutalism"
+    "neubrutalism",
+    "color-palettes"
    ],
    "collected": "2026-12-26",
    "id": "936889528754801286",
    "queries": [
     "colorful settings page ui design 2026",
     "neubrutalism ui design 2026",
-    "colorful neubrutalism ui design 2026"
+    "colorful neubrutalism ui design 2026",
+    "gradient ui design 2026"
    ],
    "title": "the website design is displayed on several different devices",
    "url": "https://www.pinterest.com/pin/936889528754801286/"
@@ -535140,14 +535316,16 @@
    "categories": [
     "portfolio",
     "social",
-    "components"
+    "components",
+    "color-palettes"
    ],
    "collected": "2026-11-14",
    "id": "944348615612463741",
    "queries": [
     "personal website design",
     "chat messaging app ui 2026",
-    "ui card design 2026"
+    "ui card design 2026",
+    "gradient ui design 2026"
    ],
    "title": "the screen is showing an image of a woman's face and text that reads marine betty",
    "url": "https://www.pinterest.com/pin/944348615612463741/"
