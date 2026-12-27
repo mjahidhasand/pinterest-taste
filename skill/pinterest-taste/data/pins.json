@@ -1249,12 +1249,14 @@
   },
   "1003599098238568433": {
    "categories": [
-    "saas-web-app"
+    "saas-web-app",
+    "ecommerce"
    ],
    "collected": "2026-12-26",
    "id": "1003599098238568433",
    "queries": [
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "product page ui design 2026"
    ],
    "title": "an image of a website page with clouds in the background",
    "url": "https://www.pinterest.com/pin/1003599098238568433/"
@@ -43163,6 +43165,18 @@
    "title": "a computer screen with the wordpress website on it and an image of a person's profile",
    "url": "https://www.pinterest.com/pin/1083326885411803898/"
   },
+  "1083326885411891499": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "1083326885411891499",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "an image of a website page with a handbag on it",
+   "url": "https://www.pinterest.com/pin/1083326885411891499/"
+  },
   "1083326885411959434": {
    "categories": [
     "ecommerce"
@@ -52304,6 +52318,18 @@
    "title": "an image of broccoli and other vegetables on the web page for food store",
    "url": "https://www.pinterest.com/pin/1087197166328915872/"
   },
+  "1087197166328919795": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "1087197166328919795",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "the landing page for an app that is designed to look like a mobile phone with green leaves on it",
+   "url": "https://www.pinterest.com/pin/1087197166328919795/"
+  },
   "1087197166328931670": {
    "categories": [
     "ecommerce"
@@ -53039,6 +53065,18 @@
    ],
    "title": "a bunch of different types of webpages on a white background with the same color scheme",
    "url": "https://www.pinterest.com/pin/1087197166332505657/"
+  },
+  "1087197166332546924": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "1087197166332546924",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "several screenshots showing different types of email",
+   "url": "https://www.pinterest.com/pin/1087197166332546924/"
   },
   "1087197166332584408": {
    "categories": [
@@ -58422,7 +58460,8 @@
     "components",
     "onboarding-auth",
     "glassmorphism",
-    "color-palettes"
+    "color-palettes",
+    "ecommerce"
    ],
    "collected": "2026-12-24",
    "id": "1089308228662025355",
@@ -58436,7 +58475,8 @@
     "ui animation 2026",
     "onboarding screens ui 2026",
     "glassmorphism ui 2026",
-    "gradient ui design 2026"
+    "gradient ui design 2026",
+    "product page ui design 2026"
    ],
    "title": "the screenshot shows how to set up an app on your iphone or ipad with good money",
    "url": "https://www.pinterest.com/pin/1089308228662025355/"
@@ -58456,13 +58496,15 @@
   "1089308228662235033": {
    "categories": [
     "components",
-    "saas-web-app"
+    "saas-web-app",
+    "ecommerce"
    ],
    "collected": "2026-12-26",
    "id": "1089308228662235033",
    "queries": [
     "button ui design 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "product page ui design 2026"
    ],
    "title": "an iphone screen with the tag on it",
    "url": "https://www.pinterest.com/pin/1089308228662235033/"
@@ -90185,6 +90227,18 @@
    "title": "the cover of modern saas dashboard ui design",
    "url": "https://www.pinterest.com/pin/1099300590369262813/"
   },
+  "1099300590369311713": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "1099300590369311713",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "Light Pinterest poster by NOVVUM X DESIGN showing a modern e-commerce product page for wireless headphones with UI tips about product visuals, key information, variations and clear calls to action.",
+   "url": "https://www.pinterest.com/pin/1099300590369311713/"
+  },
   "1099300590369604166": {
    "categories": [
     "forms-settings"
@@ -115556,6 +115610,18 @@
    "title": "the menus are being displayed on the app for ordering and sharing food to customers",
    "url": "https://www.pinterest.com/pin/1108378158352716719/"
   },
+  "1108378158352819257": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "1108378158352819257",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "an iphone with the text, need anything? welcome to gomart",
+   "url": "https://www.pinterest.com/pin/1108378158352819257/"
+  },
   "1108378158352828764": {
    "categories": [
     "onboarding-auth"
@@ -120375,6 +120441,18 @@
    ],
    "title": "the dashboard screen is shown with icons and data on it's side, as well as",
    "url": "https://www.pinterest.com/pin/1110348483170366654/"
+  },
+  "1110348483170414130": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "1110348483170414130",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "an image of a website page with the words your productivity hub is perfectly built work just the way you do",
+   "url": "https://www.pinterest.com/pin/1110348483170414130/"
   },
   "1110418851911479895": {
    "categories": [
@@ -218879,7 +218957,8 @@
     "landing-page",
     "saas-web-app",
     "ai-chat",
-    "forms-settings"
+    "forms-settings",
+    "ecommerce"
    ],
    "collected": "2026-11-15",
    "id": "1148206867533126849",
@@ -218893,7 +218972,8 @@
     "saas landing page 2026",
     "b2b saas ui design 2026",
     "colorful saas web app ui 2026",
-    "colorful settings page ui design 2026"
+    "colorful settings page ui design 2026",
+    "product page ui design 2026"
    ],
    "title": "an image of a computer screen with the words turn your ideas into action on it",
    "url": "https://www.pinterest.com/pin/1148206867533126849/"
@@ -240692,12 +240772,14 @@
   },
   "219691288069503576": {
    "categories": [
-    "saas-web-app"
+    "saas-web-app",
+    "ecommerce"
    ],
    "collected": "2026-12-26",
    "id": "219691288069503576",
    "queries": [
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "product page ui design 2026"
    ],
    "title": "a screenshot of a web page with the wordpress creation section highlighted on it",
    "url": "https://www.pinterest.com/pin/219691288069503576/"
@@ -248012,6 +248094,18 @@
    ],
    "title": "an image of a web page with many different layouts and font options on it",
    "url": "https://www.pinterest.com/pin/228839224813177370/"
+  },
+  "228979962303585909": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "228979962303585909",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "the website for body care is displayed on a white background with black and orange accents",
+   "url": "https://www.pinterest.com/pin/228979962303585909/"
   },
   "229120699789128321": {
    "categories": [
@@ -257167,7 +257261,8 @@
     "social",
     "glassmorphism",
     "wearables",
-    "saas-web-app"
+    "saas-web-app",
+    "ecommerce"
    ],
    "collected": "2026-11-18",
    "id": "245798092159755118",
@@ -257177,7 +257272,8 @@
     "social media app ui design 2026",
     "glassmorphism ui 2026",
     "smart home app ui 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "product page ui design 2026"
    ],
    "title": "an iphone with the message'i am sorry to you, and there is no phone number on it",
    "url": "https://www.pinterest.com/pin/245798092159755118/"
@@ -276297,6 +276393,18 @@
    "title": "an iphone screen showing the clothing section on which there are t - shirts and sneakers",
    "url": "https://www.pinterest.com/pin/266486502947185117/"
   },
+  "266486502947192208": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "266486502947192208",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "an image of a web page with multiple images and text on the front, side, and",
+   "url": "https://www.pinterest.com/pin/266486502947192208/"
+  },
   "266486502947201513": {
    "categories": [
     "ecommerce"
@@ -278888,7 +278996,8 @@
   "268667934019397339": {
    "categories": [
     "productivity",
-    "dashboard"
+    "dashboard",
+    "ecommerce"
    ],
    "collected": "2026-12-24",
    "id": "268667934019397339",
@@ -278896,7 +279005,8 @@
     "task management app ui 2026",
     "notes app ui 2026",
     "colorful task management app ui 2026",
-    "colorful dashboard ui design 2026"
+    "colorful dashboard ui design 2026",
+    "product page ui design 2026"
    ],
    "title": "an image of a web page with some type of information on it and someone looking at the screen",
    "url": "https://www.pinterest.com/pin/268667934019397339/"
@@ -279578,7 +279688,8 @@
    "id": "270075308904047515",
    "queries": [
     "ecommerce app ui 2026",
-    "form ui design 2026"
+    "form ui design 2026",
+    "product page ui design 2026"
    ],
    "title": "an image of a computer screen with the order section on it and other items displayed",
    "url": "https://www.pinterest.com/pin/270075308904047515/"
@@ -297008,7 +297119,8 @@
     "data visualization ui 2026",
     "colorful mobile app ui design 2026",
     "analytics dashboard ui 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "product page ui design 2026"
    ],
    "title": "someone holding an iphone in their hand with sales highlights on the screen and numbers displayed",
    "url": "https://www.pinterest.com/pin/300756081390877712/"
@@ -299678,6 +299790,18 @@
    ],
    "title": "an open laptop computer sitting on top of a black surface with the words colossal above it",
    "url": "https://www.pinterest.com/pin/314196511526472940/"
+  },
+  "314196511526758006": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "314196511526758006",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "the website is designed to look like it has an image of a wedding ring on it",
+   "url": "https://www.pinterest.com/pin/314196511526758006/"
   },
   "314196511527768161": {
    "categories": [
@@ -401666,7 +401790,8 @@
    "id": "606086062400164121",
    "queries": [
     "ecommerce app ui",
-    "ecommerce app ui 2026"
+    "ecommerce app ui 2026",
+    "product page ui design 2026"
    ],
    "title": "Northen — a men's grooming ecommerce app concept. 📝 Designed by: @orbixapps .⁠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ .⁠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ 👉 Follow @uiuxbunker for more UI inspiration⁠ and Daily Tips⁠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ Use #uiuxbunker and tag us to be feat",
    "url": "https://www.pinterest.com/pin/606086062400164121/"
@@ -403469,6 +403594,18 @@
    ],
    "title": "an image of a web page for a company",
    "url": "https://www.pinterest.com/pin/610237818261501760/"
+  },
+  "610237818313069198": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "610237818313069198",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "create logo design, modern logo design, logo designe, logo designer, logo design branding, logo designer portfolio",
+   "url": "https://www.pinterest.com/pin/610237818313069198/"
   },
   "610308187049733447": {
    "categories": [
@@ -422314,6 +422451,18 @@
    ],
    "title": "the error screen shows that there are two different types of air conditioners and one is not",
    "url": "https://www.pinterest.com/pin/658581145538184933/"
+  },
+  "658581145557781485": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "658581145557781485",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "White minimal landing page with a dark grey pebble speaker, a coral strap and the headline \"Small Size, Big Sound\".",
+   "url": "https://www.pinterest.com/pin/658581145557781485/"
   },
   "658651514305886485": {
    "categories": [
@@ -456320,6 +456469,18 @@
    "title": "Smart energy control app UI UX design featuring real-time usage charts, device controls, and a clean modern dashboard interface",
    "url": "https://www.pinterest.com/pin/759278818473515034/"
   },
+  "759278818473515041": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "759278818473515041",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "Modern website UI UX design featuring a clean layout, strong typography, and intuitive navigation in a professional interface",
+   "url": "https://www.pinterest.com/pin/759278818473515041/"
+  },
   "759278818473535862": {
    "categories": [
     "fintech"
@@ -456645,6 +456806,18 @@
    ],
    "title": "Screen recording in a smartphone mockup on a black background showing a red mobile screen with the headline \"How does your brand read today?\", a white slider being dragged and a score changing UI animation, mobile microi",
    "url": "https://www.pinterest.com/pin/759771399724184410/"
+  },
+  "759771399724907635": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "759771399724907635",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "Whole iPhone centred on a light grey background showing a light mobile services page with a large headline and tabs, website design, web design inspiration, UI design, AirWeb, mobile website design, responsive web design",
+   "url": "https://www.pinterest.com/pin/759771399724907635/"
   },
   "759841768417203371": {
    "categories": [
@@ -469919,6 +470092,18 @@
    "title": "a computer screen with a bar chart on it and an arrow pointing to the right",
    "url": "https://www.pinterest.com/pin/800092690092228331/"
   },
+  "800092690093476187": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "800092690093476187",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "an advertisement for the air5 model is shown in front of a table with a laptop on it",
+   "url": "https://www.pinterest.com/pin/800092690093476187/"
+  },
   "800092690093986539": {
    "categories": [
     "data-viz",
@@ -477324,12 +477509,14 @@
   },
   "824721750558405725": {
    "categories": [
-    "landing-page"
+    "landing-page",
+    "ecommerce"
    ],
    "collected": "2026-12-08",
    "id": "824721750558405725",
    "queries": [
-    "landing page design 2026"
+    "landing page design 2026",
+    "product page ui design 2026"
    ],
    "title": "the web page is shown with different colors and sizes",
    "url": "https://www.pinterest.com/pin/824721750558405725/"
@@ -499776,6 +499963,18 @@
    ],
    "title": "two cell phones sitting next to each other on top of a black surface with dark background",
    "url": "https://www.pinterest.com/pin/879468633531671460/"
+  },
+  "879468633532584526": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "879468633532584526",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "an orange and black website design with the words smart watches on it",
+   "url": "https://www.pinterest.com/pin/879468633532584526/"
   },
   "879468633532866469": {
    "categories": [
@@ -533150,13 +533349,15 @@
   "936889528754801226": {
    "categories": [
     "typography",
-    "saas-web-app"
+    "saas-web-app",
+    "ecommerce"
    ],
    "collected": "2026-12-25",
    "id": "936889528754801226",
    "queries": [
     "colorful typography web design 2026",
-    "web app interface design 2026"
+    "web app interface design 2026",
+    "product page ui design 2026"
    ],
    "title": "This contains an image of: Жми на перейти, чтоб посмотреть портфолио и заказать разработку сайта",
    "url": "https://www.pinterest.com/pin/936889528754801226/"
@@ -534373,7 +534574,8 @@
     "saas web app ui 2026",
     "ecommerce app ui 2026",
     "landing page design 2026",
-    "fintech app ui 2026"
+    "fintech app ui 2026",
+    "product page ui design 2026"
    ],
    "title": "the website design is designed to look like it could be used for many different purposes",
    "url": "https://www.pinterest.com/pin/939141328567729385/"
@@ -543870,6 +544072,18 @@
    ],
    "title": "Video pin showing a Rise trading guides web page with finance article cards, a centered article modal, 3D coin visuals, QR code CTA, and minimal fintech UI design.",
    "url": "https://www.pinterest.com/pin/961377851726862283/"
+  },
+  "961377851726868234": {
+   "categories": [
+    "ecommerce"
+   ],
+   "collected": "2026-12-27",
+   "id": "961377851726868234",
+   "queries": [
+    "product page ui design 2026"
+   ],
+   "title": "Two mobile screens showing a Rise trading guides interface with search, article cards, a detailed trading article page, and App Store and Google Play buttons.",
+   "url": "https://www.pinterest.com/pin/961377851726868234/"
   },
   "961377851727015887": {
    "categories": [
