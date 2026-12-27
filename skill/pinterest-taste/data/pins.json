@@ -580,6 +580,18 @@
    "title": "the app is designed to look like it has fruits and vegetables on it, as well as other items",
    "url": "https://www.pinterest.com/pin/1001206560934758083/"
   },
+  "1001206560935431073": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "1001206560935431073",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "an orange and black background with two cell phones on top of each other, one showing the time",
+   "url": "https://www.pinterest.com/pin/1001206560935431073/"
+  },
   "1001276929640240197": {
    "categories": [
     "saas-web-app",
@@ -7127,6 +7139,18 @@
    ],
    "title": "three mobile screens showing the pricing and price of vitamins on each side of them",
    "url": "https://www.pinterest.com/pin/1018517272010228278/"
+  },
+  "1018587640715272349": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "1018587640715272349",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "data strings with different colors and sizes",
+   "url": "https://www.pinterest.com/pin/1018587640715272349/"
   },
   "1018587640744600562": {
    "categories": [
@@ -97285,7 +97309,8 @@
    "collected": "2026-12-15",
    "id": "1101904233868723231",
    "queries": [
-    "data visualization ui 2026"
+    "data visualization ui 2026",
+    "colorful data visualization ui 2026"
    ],
    "title": "an info board showing the different types of data in each part of the web page",
    "url": "https://www.pinterest.com/pin/1101904233868723231/"
@@ -221419,7 +221444,8 @@
     "wearables",
     "neubrutalism",
     "forms-settings",
-    "dashboard"
+    "dashboard",
+    "data-viz"
    ],
    "collected": "2026-11-28",
    "id": "1148910555098204857",
@@ -221429,7 +221455,8 @@
     "neubrutalism ui design 2026",
     "colorful neubrutalism ui design 2026",
     "colorful settings page ui design 2026",
-    "colorful dashboard ui design 2026"
+    "colorful dashboard ui design 2026",
+    "colorful data visualization ui 2026"
    ],
    "title": "This contains an image of: Website Design Inspiration – A Beautiful Health & Fitness Dashboard UI",
    "url": "https://www.pinterest.com/pin/1148910555098204857/"
@@ -257210,7 +257237,8 @@
    "collected": "2026-12-27",
    "id": "244461086019486288",
    "queries": [
-    "data visualization ui 2026"
+    "data visualization ui 2026",
+    "colorful data visualization ui 2026"
    ],
    "title": "the dark background has many different types of data on it, including numbers and graphs",
    "url": "https://www.pinterest.com/pin/244461086019486288/"
@@ -289560,6 +289588,18 @@
    "title": "the dashboard screen shows that there are many different types of data in each section, including graphs",
    "url": "https://www.pinterest.com/pin/279012139412512036/"
   },
+  "279012139412552380": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "279012139412552380",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "the dashboard screen shows different types of data",
+   "url": "https://www.pinterest.com/pin/279012139412552380/"
+  },
   "279012139412565437": {
    "categories": [
     "dashboard",
@@ -292178,7 +292218,8 @@
    "collected": "2026-12-27",
    "id": "282812051597428334",
    "queries": [
-    "data visualization ui 2026"
+    "data visualization ui 2026",
+    "colorful data visualization ui 2026"
    ],
    "title": "an iphone screen with the map of new zealand on it and other screens showing different locations",
    "url": "https://www.pinterest.com/pin/282812051597428334/"
@@ -335678,6 +335719,18 @@
    "title": "an image of a web page with the text form options highlighted in black and green",
    "url": "https://www.pinterest.com/pin/447897125456357012/"
   },
+  "447897125463318749": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "447897125463318749",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "a map that shows the number of people who have visited each house district in each district",
+   "url": "https://www.pinterest.com/pin/447897125463318749/"
+  },
   "448037862951542525": {
    "categories": [
     "travel-booking"
@@ -337179,6 +337232,18 @@
    ],
    "title": "three smartphones with different messages on them, one is showing the time and another has an image of a woman riding a skateboard",
    "url": "https://www.pinterest.com/pin/4503668368196237/"
+  },
+  "450500769000990092": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "450500769000990092",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "an orange and black poster with different types of graphs",
+   "url": "https://www.pinterest.com/pin/450500769000990092/"
   },
   "450571137732398203": {
    "categories": [
@@ -376310,6 +376375,18 @@
    "title": "the website is designed to look like it has an suv in front and side view",
    "url": "https://www.pinterest.com/pin/520025088243262073/"
   },
+  "520025088243845735": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "520025088243845735",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "the screen is showing different stages of sleep",
+   "url": "https://www.pinterest.com/pin/520025088243845735/"
+  },
   "520025088243893407": {
    "categories": [
     "onboarding-auth"
@@ -398746,12 +398823,14 @@
   },
   "599401031704170323": {
    "categories": [
-    "bento-grid"
+    "bento-grid",
+    "data-viz"
    ],
    "collected": "2026-12-27",
    "id": "599401031704170323",
    "queries": [
-    "bento grid ui design 2026"
+    "bento grid ui design 2026",
+    "colorful data visualization ui 2026"
    ],
    "title": "four different images with people standing in the center and on top of them, one is pointing",
    "url": "https://www.pinterest.com/pin/599401031704170323/"
@@ -441343,6 +441422,18 @@
    "title": "a black and white photo with the text transactions review on it's screen",
    "url": "https://www.pinterest.com/pin/710865122471479927/"
   },
+  "710865122482669179": {
+   "categories": [
+    "data-viz"
+   ],
+   "collected": "2026-12-27",
+   "id": "710865122482669179",
+   "queries": [
+    "colorful data visualization ui 2026"
+   ],
+   "title": "an array of different app icons on a black background, including numbers and data bars",
+   "url": "https://www.pinterest.com/pin/710865122482669179/"
+  },
   "711076228714014951": {
    "categories": [
     "data-viz",
@@ -451565,7 +451656,8 @@
    "queries": [
     "web app interface design 2026",
     "bento grid ui design 2026",
-    "data visualization ui 2026"
+    "data visualization ui 2026",
+    "colorful data visualization ui 2026"
    ],
    "title": "Neura - task planning dashboard 📝 Designed by: @slabpixel .⁠⠀⠀⠀⠀⠀⠀ .⁠⠀⠀⠀⠀⠀⠀ 👉 Follow @uiuxbunker for more UI inspiration⁠ and Daily Tips⁠⠀⠀⠀⠀⠀⠀ Use #uiuxbunker and tag us to be featured 😉⠀⠀⠀⠀ .⠀⠀⠀⠀ .⁠⠀⠀⠀⠀⠀ #ui #ux #appde",
    "url": "https://www.pinterest.com/pin/741334788711396627/"
