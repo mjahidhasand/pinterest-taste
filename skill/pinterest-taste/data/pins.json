@@ -49371,14 +49371,16 @@
   "1084382416567393662": {
    "categories": [
     "mobile-app",
-    "forms-settings"
+    "forms-settings",
+    "onboarding-auth"
    ],
    "collected": "2026-12-08",
    "id": "1084382416567393662",
    "queries": [
     "ios app ui 2026",
     "mobile app ui design 2026",
-    "settings page ui design 2026"
+    "settings page ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "two screens showing the same user's profile on their mobile devices, one with different emoticions",
    "url": "https://www.pinterest.com/pin/1084382416567393662/"
@@ -84945,7 +84947,8 @@
     "ai-chat",
     "social",
     "neubrutalism",
-    "mobile-app"
+    "mobile-app",
+    "onboarding-auth"
    ],
    "collected": "2026-12-04",
    "id": "1096696946796658499",
@@ -84960,7 +84963,8 @@
     "ios app ui 2026",
     "colorful neubrutalism ui design 2026",
     "ai chat app ui 2026",
-    "mobile app ui design 2026"
+    "mobile app ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "This contains an image of: Medical Website Design",
    "url": "https://www.pinterest.com/pin/1096696946796658499/"
@@ -124173,7 +124177,8 @@
    "collected": "2026-12-28",
    "id": "1110700326893843426",
    "queries": [
-    "login signup ui design 2026"
+    "login signup ui design 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "two iphone screens showing different messages on them",
    "url": "https://www.pinterest.com/pin/1110700326893843426/"
@@ -124732,7 +124737,7 @@
    "queries": [
     "onboarding screens ui 2026"
    ],
-   "title": "",
+   "title": "an iphone with the welcome screen displayed on it's back side, next to a white background",
    "url": "https://www.pinterest.com/pin/1110770695651303427/"
   },
   "1110770695651585581": {
@@ -261113,12 +261118,14 @@
   },
   "238620480263195456": {
    "categories": [
-    "mobile-app"
+    "mobile-app",
+    "onboarding-auth"
    ],
    "collected": "2026-12-28",
    "id": "238620480263195456",
    "queries": [
-    "ios app ui 2026"
+    "ios app ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "an iphone screen showing the time and date options for each event in which you are going",
    "url": "https://www.pinterest.com/pin/238620480263195456/"
@@ -345461,15 +345468,17 @@
   "440086194862923823": {
    "categories": [
     "mobile-app",
-    "wearables"
+    "wearables",
+    "onboarding-auth"
    ],
    "collected": "2026-12-23",
    "id": "440086194862923823",
    "queries": [
     "ios app ui 2026",
-    "smart home app ui 2026"
+    "smart home app ui 2026",
+    "onboarding screens ui 2026"
    ],
-   "title": "",
+   "title": "an iphone with the text'add more power'on it, next to a white background",
    "url": "https://www.pinterest.com/pin/440086194862923823/"
   },
   "440086194862923879": {
@@ -485109,7 +485118,8 @@
     "social media app ui design 2026",
     "settings page ui design 2026",
     "product page ui design 2026",
-    "glassmorphism ui 2026"
+    "glassmorphism ui 2026",
+    "onboarding screens ui 2026"
    ],
    "title": "someone is holding up their iphone with sales insights on the screen",
    "url": "https://www.pinterest.com/pin/797418677821137380/"
